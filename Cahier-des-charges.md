@@ -35,21 +35,21 @@ Chaque élément du cahier des charges reçoit un identifiant unique. Ces identi
 
 ## 1.1. Présentation du client / de l'entreprise
 
-Le client est M. Mertens, gérant du Comptoir des Curieux, café organisant chaque mardi soir une soirée quiz ouverte à plusieurs équipes.
+Le client est M. Mertens, gérant du café Le Comptoir des Curieux, qui organise chaque mardi soir une soirée quiz ouverte à plusieurs équipes.
 
-Les soirées sont organisées tout les mardis de 20h à 22h30. Durant ces soirées, 10 à 16 équipes s'affrontent au cours de différentes manches. Les questions sont posées par un employé et en suite affiché sur un projecteur. Et les équipes écrivent leurs réponses sur un bout de papier.
+Ces soirées se déroulent tous les mardis, de 20 h à 22 h 30, et rassemblent entre 10 et 16 équipes qui s’affrontent au cours de plusieurs manches. Les questions sont lues par un employé, puis projetées sur un écran afin que l’ensemble des participants puisse les consulter. Chaque équipe inscrit ses réponses sur une feuille de papier.
 
-Les équipes s'auto corrige à la fin de chaque manche, et a la fin de la soirée, les employés ramassent les feuilles de chaque équipe afin de comptabilisé les points.
+À la fin de chaque manche, les équipes procèdent à l’autocorrection de leurs réponses. Une fois la soirée terminée, les employés récupèrent les feuilles de chaque équipe afin de comptabiliser les points et d’établir le classement final.
 
 ## 1.2. Présentation du projet
 
 **Situation actuelle**
 
-Le client compte les points de chaque équipe sur papier et rencontres les problèmes suivants:
-* Erreur de comptage de points;
-* Classement donner uniquement à la fin;
-* Eventuelle triche possible;
-* Les questions ne doivent pas être redondante.
+Le client comptabilise actuellement les points de chaque équipe manuellement, sur papier. Cette méthode présente plusieurs inconvénients :
+* **Risque d’erreurs de comptage :** le calcul manuel des points peut entraîner des erreurs dans le décompte des scores;
+* **Absence de classement en temps réel :** le classement des équipes n’est communiqué qu’à la fin de la soirée, empêchant les participants de suivre leur position au fil des manches;
+* **Risque de triche :** le système actuel ne permet pas de garantir pleinement l’intégrité des réponses et de la comptabilisation des points;
+* **Répétition des questions :** il est nécessaire de veiller à ce que les questions ne soient pas répétées d’une soirée à l’autre.
 
 **Parties prenantes**
 
@@ -61,7 +61,7 @@ Le client compte les points de chaque équipe sur papier et rencontres les probl
 
 **Grandes lignes du project**
 
-Une application web permettant de faciliter l'organisation des soirées quiz afin d'alléger la charge de travail des employés.
+Le projet consiste à développer une **application web permettant de simplifier l’organisation des soirées quiz du Comptoir des Curieux**, tout en réduisant la charge de travail des employés. Elle permettra notamment d’automatiser la gestion des scores, d’afficher le classement des équipes en temps réel, de limiter les risques de triche et d’éviter la répétition des questions.
 
 ## 1.3. Objectifs du projet 
 
