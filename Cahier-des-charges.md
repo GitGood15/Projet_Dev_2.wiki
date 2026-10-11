@@ -15,6 +15,10 @@ creation-date: 2026-10-11
 - **Auteurs :** 2TL1-1
 - **Validation par le client :** xxx
 
+| Version | Date | Modification |
+| --- | --- | --- |
+| 1.0 | xx/xx | xxxxx |
+
 ## Conventions d'identification
 
 Chaque élément du cahier des charges reçoit un identifiant unique. Ces identifiants permettent d'y faire référence partout : dans le document lui-même, dans les diagrammes UML, les tests, les issues GitHub et lors de la recette.
