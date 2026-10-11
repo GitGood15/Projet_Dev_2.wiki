@@ -1,7 +1,5 @@
 ---
 creation-date: 2026-10-11
-parent: "[[Dev II]]"
-type: note
 ---
 # Cahier des charges - Application gestion d'une soirée quiz
 
