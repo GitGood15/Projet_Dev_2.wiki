@@ -62,18 +62,16 @@ Le client compte les points de chaque équipe sur papier et rencontres les probl
 
 **Grandes lignes du project**
 
-Une application web de quiz permettant de :
+Une application web permettant de faciliter l'organisation des soirées quiz afin d'alléger la charge de travail des employés.
+
+## 1.3. Objectifs du projet 
+
+L'application doit permettre de :
 * Encoder les questions ;
 * Afficher les questions ;
 * Créer des manches spéciales ;
 * Comptabiliser les points ;
 * Afficher le classements des équipes ;
-
-## 1.3. Objectifs du projet
-
-- Ce que le projet permet concrètement de résoudre. Chaque objectif doit être mesurable.
-- Plus-value de la réalisation : qu'est-ce que le client va gagner avec ce projet ? Idéalement quantifiable.
-- Risques en cas de non-réalisation, alternatives possibles.
 
 # 2. Description générale
 
