@@ -3,7 +3,7 @@ creation-date: 2026-10-11
 parent: "[[Dev II]]"
 type: note
 ---
-# Template — Cahier des charges
+# Cahier des charges - Application gestion d'une soirée quiz
 
 *Dans ce template, seuls les titres sont à conserver : supprimez les explications et les exemples avant d'y ajouter le contenu propre à votre projet*
 
