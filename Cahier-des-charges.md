@@ -16,7 +16,9 @@ type: note
 - **Titre :** Application de gestion d'une soirée quiz
 - **Auteurs :** 2TL1-1
 - **Validation par le client :** xxx
-- ...
+| Version| Date | Modification |
+| --- | --- | --- |
+| 1.0 | xx/xx | xxxxx |
 
 ## Conventions d'identification
 
