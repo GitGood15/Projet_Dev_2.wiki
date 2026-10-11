@@ -60,9 +60,14 @@ Le client compte les points de chaque équipe sur papier et rencontres les probl
 | Employé du café | Utilisateur clé.  |
 | Groupe 2TL1-1 (étudiants) | Prestataire. Réalise l'application |
 
-- Problématique à solutionner : quelle est la situation actuelle, et quels problèmes pose-t-elle ?
-- Présentation des parties prenantes (client, prestataires, ...)
-- Présentation des grandes lignes du projet
+**Grandes lignes du project**
+
+Une application web de quiz permettant de :
+* Encoder les questions ;
+* Afficher les questions ;
+* Créer des manches spéciales ;
+* Comptabiliser les points ;
+* Afficher le classements des équipes ;
 
 ## 1.3. Objectifs du projet
 
