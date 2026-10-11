@@ -13,10 +13,9 @@ type: note
 
 # Informations sur le document
 
-- Titre
-- Auteurs
-- Historique : dates des différentes versions, et modifications apportées à chaque version
-- Date de validation par le client
+- **Titre :** Application de gestion d'une soirée quiz
+- **Auteurs :** 2TL1-1
+- **Validation par le client :** xxx
 - ...
 
 ## Conventions d'identification
