@@ -43,7 +43,6 @@ Les équipes s'auto corrige à la fin de chaque manche, et a la fin de la soiré
 
 ## 1.2. Présentation du projet
 
-**Problèmatique**
 **Situation actuelle**
 
 Le client compte les points de chaque équipe sur papier et rencontres les problèmes suivants:
