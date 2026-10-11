@@ -65,12 +65,12 @@ Le projet consiste à développer une **application web permettant de simplifier
 
 ## 1.3. Objectifs du projet 
 
-L'application doit permettre de :
-* Encoder les questions ;
-* Afficher les questions ;
-* Créer des manches spéciales ;
-* Comptabiliser les points ;
-* Afficher le classements des équipes ;
+L’application devra proposer les fonctionnalités suivantes :
+* **Gestion des questions :** permettre aux employés d’encoder, de modifier et de gérer les questions du quiz.
+* **Affichage des questions :** projeter les questions sur un écran afin qu’elles soient visibles par l’ensemble des équipes participantes.
+* **Création de manches spéciales :** permettre la création de manches avec des règles ou des modalités de jeu particulières.
+* **Comptabilisation des points :** automatiser le calcul et l’enregistrement des scores de chaque équipe afin de limiter les erreurs de comptage.
+* **Affichage du classement :** afficher le classement des équipes au fil des manches, afin que les participants puissent suivre leur progression tout au long de la soirée.
 
 # 2. Description générale
 
