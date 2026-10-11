@@ -33,14 +33,32 @@ Chaque élément du cahier des charges reçoit un identifiant unique. Ces identi
 
 # 1. Contexte
 
-Objectif de cette section : avoir rapidement en tête les éléments et enjeux principaux permettant de comprendre le reste du document.
-
 ## 1.1. Présentation du client / de l'entreprise
 
-- Présentation du client
-- Présentation de son contexte métier et de ses enjeux
+Le client est M. Mertens, gérant du Comptoir des Curieux, café organisant chaque mardi soir une soirée quiz ouverte à plusieurs équipes.
+
+Les soirées sont organisées tout les mardis de 20h à 22h30. Durant ces soirées, 10 à 16 équipes s'affrontent au cours de différentes manches. Les questions sont posées par un employé et en suite affiché sur un projecteur. Et les équipes écrivent leurs réponses sur un bout de papier.
+
+Les équipes s'auto corrige à la fin de chaque manche, et a la fin de la soirée, les employés ramassent les feuilles de chaque équipe afin de comptabilisé les points.
 
 ## 1.2. Présentation du projet
+
+**Problèmatique**
+**Situation actuelle**
+
+Le client compte les points de chaque équipe sur papier et rencontres les problèmes suivants:
+* Erreur de comptage de points;
+* Classement donner uniquement à la fin;
+* Eventuelle triche possible;
+* Les questions ne doivent pas être redondante.
+
+**Parties prenantes**
+
+| Parties prenantes | Rôle |
+| --- | --- |
+| M. Mertens, Gérant du café | Client. Valide le cahier des charges et prononce la reception. |
+| Employé du café | Utilisateur clé.  |
+| Groupe 2TL1-1 (étudiants) | Prestataire. Réalise l'application |
 
 - Problématique à solutionner : quelle est la situation actuelle, et quels problèmes pose-t-elle ?
 - Présentation des parties prenantes (client, prestataires, ...)
