@@ -35,42 +35,43 @@ Chaque élément du cahier des charges reçoit un identifiant unique. Ces identi
 
 ## 1.1. Présentation du client / de l'entreprise
 
-Le client est M. Mertens, gérant du café Le Comptoir des Curieux, qui organise chaque mardi soir une soirée quiz ouverte à plusieurs équipes.
+Le Comptoir des Curieux est un café situé à Louvain-la-Neuve, représenté par M. Mertens, qui organise chaque semaine des soirées quiz. Ces soirées réunissent généralement entre 10 et 16 équipes qui s'affrontent sur plusieurs manches.
 
-Ces soirées se déroulent tous les mardis, de 20 h à 22 h 30, et rassemblent entre 10 et 16 équipes qui s’affrontent au cours de plusieurs manches. Les questions sont lues par un employé, puis projetées sur un écran afin que l’ensemble des participants puisse les consulter. Chaque équipe inscrit ses réponses sur une feuille de papier.
-
-À la fin de chaque manche, les équipes procèdent à l’autocorrection de leurs réponses. Une fois la soirée terminée, les employés récupèrent les feuilles de chaque équipe afin de comptabiliser les points et d’établir le classement final.
+M. Mertens prépare les questions, anime les soirées et assure le suivi des scores et du classement. Il souhaite simplifier l'organisation de ces événements tout en conservant leur ambiance conviviale et compétitive.
 
 ## 1.2. Présentation du projet
 
-**Situation actuelle**
+**Situation actuelle.** Les questions sont préparées et projetées avec PowerPoint. Les équipes inscrivent leurs réponses sur papier, puis corrigent celles des autres équipes. Gaët récupère les scores et établit manuellement le classement. La manche à miser nécessite également un suivi particulier des mises et des points gagnés ou perdus.
 
-Le client comptabilise actuellement les points de chaque équipe manuellement, sur papier. Cette méthode présente plusieurs inconvénients :
-* **Risque d’erreurs de comptage :** le calcul manuel des points peut entraîner des erreurs dans le décompte des scores;
-* **Absence de classement en temps réel :** le classement des équipes n’est communiqué qu’à la fin de la soirée, empêchant les participants de suivre leur position au fil des manches;
-* **Risque de triche :** le système actuel ne permet pas de garantir pleinement l’intégrité des réponses et de la comptabilisation des points;
-* **Répétition des questions :** il est nécessaire de veiller à ce que les questions ne soient pas répétées d’une soirée à l’autre.
+Cette organisation pose plusieurs problèmes :
+
+* les calculs manuels entraînent des risques d'erreurs et ralentissent les soirées ;
+* la préparation des questions est longue, notamment lorsqu'elles proviennent de fichiers PowerPoint ou Excel ;
+* le suivi du championnat annuel, basé sur les dix meilleurs résultats de chaque équipe, demande du temps ;
+* les changements de nom des équipes compliquent la conservation de leur historique.
 
 **Parties prenantes**
 
 | Parties prenantes | Rôle |
 | --- | --- |
-| M. Mertens, Gérant du café | Client. Valide le cahier des charges et prononce la reception. |
-| Employé du café | Utilisateur clé.  |
+| M. Mertens, Gérant du café | Client et utilisateur principal. Définit les besoins et valide la solution. |
+| Équipes participantes | Bénéficiaires indirects du système, grâce à un suivi plus fiable des scores.  |
 | Groupe 2TL1-1 (étudiants) | Prestataire. Réalise l'application |
 
-**Grandes lignes du project**
-
-Le projet consiste à développer une **application web permettant de simplifier l’organisation des soirées quiz du Comptoir des Curieux**, tout en réduisant la charge de travail des employés. Elle permettra notamment d’automatiser la gestion des scores, d’afficher le classement des équipes en temps réel, de limiter les risques de triche et d’éviter la répétition des questions.
+**Grandes lignes du projet.** Développer une application permettant de gérer les équipes, les scores, les mises et les classements. PowerPoint sera conservé pour projeter les questions, les images et la musique. L'application fonctionnera sur l'ordinateur du café, sans dépendre d'Internet, et permettra de sauvegarder les données sur une clé USB.
 
 ## 1.3. Objectifs du projet 
 
-L’application devra proposer les fonctionnalités suivantes :
-* **Gestion des questions :** permettre aux employés d’encoder, de modifier et de gérer les questions du quiz.
-* **Affichage des questions :** projeter les questions sur un écran afin qu’elles soient visibles par l’ensemble des équipes participantes.
-* **Création de manches spéciales :** permettre la création de manches avec des règles ou des modalités de jeu particulières.
-* **Comptabilisation des points :** automatiser le calcul et l’enregistrement des scores de chaque équipe afin de limiter les erreurs de comptage.
-* **Affichage du classement :** afficher le classement des équipes au fil des manches, afin que les participants puissent suivre leur progression tout au long de la soirée.
+1. **Automatisation des scores :** calculer automatiquement les points des équipes, y compris ceux de la manche à miser.
+2. **Classement automatique :** mettre à jour le classement de chaque soirée dès que les scores sont modifiés.
+3. **Gestion des questions :** faciliter l'importation et l'organisation des questions et éviter leur réutilisation avant un an.
+4. **Suivi des équipes :** conserver l'historique des résultats malgré les changements de nom des équipes.
+5. **Gestion du championnat :** calculer automatiquement le classement annuel en retenant les dix meilleurs résultats de chaque équipe.
+6. **Protection des données :** sauvegarder les données et permettre d'annuler la dernière modification en cas d'erreur.
+
+**Plus-value attendue.** Réduction du temps consacré aux calculs et à la préparation, diminution des erreurs de classement et meilleure gestion du championnat annuel. Gaët pourra ainsi se concentrer davantage sur l'animation des soirées.
+
+**Risques en cas de non-réalisation, alternatives.** Les calculs manuels, les risques d'erreurs et les difficultés de suivi du championnat persisteront. Le maintien de PowerPoint et des méthodes actuelles reste possible, mais ne résout pas ces problèmes.
 
 # 2. Description générale
 
