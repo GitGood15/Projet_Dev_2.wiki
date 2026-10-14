@@ -17,7 +17,7 @@ creation-date: 2026-10-11
 
 | Version | Date | Modification |
 | --- | --- | --- |
-| 1.0 | xx/xx | xxxxx |
+| 1.0 | 10/10 | Première version, après l'entretien avec le gérant du café |
 
 ## Conventions d'identification
 
