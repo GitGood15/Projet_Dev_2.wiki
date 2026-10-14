@@ -75,23 +75,34 @@ Cette organisation pose plusieurs problèmes :
 
 # 2. Description générale
 
-Objectif de cette section : donner les grandes lignes de la solution à réaliser.
-
 ## 2.1. Vue d'ensemble du produit et de son environnement
 
-- Systèmes existants avec lesquels la solution doit cohabiter ou communiquer
-- Interfaces avec ces systèmes
-- ...
+L'application sera utilisé par M. Mertens depuis l'ordinateur du Comptoir des Curieux. Elle permettra de gérer les équipes, les questions, les scores des soirées et le classement du championnat annuel.
+
+Le café utilise actuellement PowerPoint pour préparer et projeter les questions. Celui-ci sera conservé pour afficher les questions, les images et diffuser la musique. L'application fonctionnera localement, sans connexion internet obligatoire. Les données seront enregistrées automatiquement sur l'ordinateur et pourront être sauvegardées sur clé USB.
 
 ## 2.2. Profils utilisateurs (acteurs)
 
-Pour chaque type d'utilisateur : qui il est, ce qu'il attend du système, son niveau de familiarité avec l'informatique, ses contraintes particulières.
+| Acteur | Description |
+| --- | --- |
+| M. Mertens | Responsable du café et utilisateur principal. Prépare et anime les quiz, encode les scores et consulte les classements. |
+| Équipes participantes | Participent aux soirées quiz. Elles bénéficient d'un calcul plus fiable des scores et d'un suivi du championnat.  |
+| Groupe 2TL1-1 (étudiants) | Conçoit, développe et teste l'application selon les besoins exprimés par M. Mertens. |
 
 ## 2.3. Périmètre
 
-Ce qui est inclus, et ce qui est explicitement exclu. Cet élément est important à préciser afin d'éviter les dérives de périmètre et les débordements de budget !
+**Inclus :**
+* La gestion des équipes et de leurs capitaines.
+* La gestion et l’importation des questions depuis des fichiers.
+* Le suivi de l’historique des questions et la prévention de leur réutilisation pendant un an.
+* L’encodage et le calcul automatique des scores, y compris ceux de la manche à miser.
+* L’affichage du classement de chaque soirée.
+* Le calcul du classement annuel en retenant les dix meilleurs résultats de chaque équipe.
+* La sauvegarde des données et l’annulation de la dernière modification.
 
-Les exclusions doivent avoir été validées avec le client.
+**Exclus :**
+* Le remplacement de PowerPoint pour la projection des questions, des images et de la musique.
+* La nécessité d’une connexion Internet ou d’un service en ligne pour utiliser l’application.
 
 ## 2.4. Règles métier
 
