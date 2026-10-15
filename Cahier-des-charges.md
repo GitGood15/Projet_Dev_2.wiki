@@ -106,10 +106,6 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 ## 2.4. Règles métier
 
-Les règles métier sont les informations relatives au domaine du projet, qui devront être respectées par la solution.
-
-*Exemples :*
-
 - *RM-01 : Une partie dure environ 2H30, cette partie est divisée en 8 manches de 10 questions.*
 - *RM-02 : La soirée quiz se déroulera chaque mardi de 20H à 22H30.*
 - *RM-03 : Une équipe est représentée par un nom ainsi qu'un capitaine.*
