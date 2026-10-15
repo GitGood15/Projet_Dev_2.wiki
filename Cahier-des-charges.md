@@ -154,11 +154,7 @@ Une exigence est une condition **précise et vérifiable** que le système doit 
 
 ## 3.1. Exigences fonctionnelles
 
-Une fonctionnalité est un service offert à un acteur. Elle est découpée en exigences, chacune précise et testable. Les fonctionnalités et exigences font référence aux règles métier et aux données par leurs identifiants.
 
-### Vue d'ensemble
-
-Ce tableau reprend la liste de toutes les fonctionnalités, avec les intervenants concernés par chacune d'elle
 
 | ID     | Fonctionnalité            | Acteur(s) | Priorité        |
 | ------ | ------------------------- | --------- | --------------- |
@@ -169,8 +165,6 @@ Ce tableau reprend la liste de toutes les fonctionnalités, avec les intervenant
 | *F-05* | *Consulter le classement d'une soirée*| *M.Mertens*| *Indispensable* |
 | *F-06* | * Sauvegarder,restaurer ou annuler la dernière modification* | *M.Mertens*| *Souhaitable* |
 
-
-Priorités : **indispensable**, **souhaitable**, **optionnelle** (si le temps le permet).
 
 
 ### Minimum Viable Product
