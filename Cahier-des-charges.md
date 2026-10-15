@@ -106,7 +106,7 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 ## 2.4. Règles métier
 
-- *RM-01 : Une partie dure environ 2H30, cette partie est divisée en 8 manches de 10 questions.*
+- *RM-01 : Une partie dure environ 2H30, cette partie est divisée en 6 manches de 8 questions.*
 - *RM-02 : La soirée quiz se déroulera chaque mardi de 20H à 22H30.*
 - *RM-03 : Une équipe est représentée par un nom ainsi qu'un capitaine.*
 - *RM-04 : Une équipe peut changer de nom, elle reste la même équipe et son historique est conservé.*
@@ -114,6 +114,10 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 - *RM-06 : Les équipes corrigent les réponses des autres et les scores sont ensuite encodés dans l'application.*
 - *RM-07 : Le classement final est établi selon le nombre de points accumulés à chaque manche.*
 - *RM-08 : Si 2 équipes sont à égalité une question subsidiaire sort pour départager les équipes.*
+- *RM-09 : Une bonne réponse rapporte 1 point. Une mauvaise réponse ne fait perdre aucun point, sauf dans les manche à miser.*
+- *RM-10 : Lors de la manche à miser, chaque équipe mise entre 1 et 5 points par question. Une bonne réponse rapporte le montant misé et une mauvaise réponse le fait perdre.*
+- *RM-11 : Le nombre d'équipes participantes est généralement compris entre 10 et 16. Des équipes peuvent être ajoutées en cours de soirée.*
+- *RM-12 : Le classement du championnat annuel est calculé à partir des dix meilleurs résultats de chaque équipe.*
 
 
 ## 2.5. Données
