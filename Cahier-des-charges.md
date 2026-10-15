@@ -206,15 +206,15 @@ Ce MVP doit permettre une première démo rapide au client et/ou aux utilisateur
 
 Pour définir le MVP : Listez la ou les fonctionnalités (ID et descriptif court) qui vous paraissent les plus prioritaires en terme de "business value", tout en constituant un produit cohérent bien que minimal.  Justifiez ce choix.  
 
-### F-01 — Nom de la fonctionnalité
+### F-01 — Gérer les équipes
 
-**Acteur(s) :** *...* 
+**Acteur(s) :** *M.Mertens* 
 
-**Priorité :** *indispensable / souhaitable / optionnelle*
+**Priorité :** *indispensable*
 
 #### Description
 
-*Exemple : le patient doit pouvoir réserver un rendez-vous, en indiquant le jour et l'heure sélectionnés et en indiquant la raison de ce rendez-vous parmi une liste (première consultation, suivi post-opératoire, consultation de contrôle : voir RM-05). Il doit également indiquer son nom et son adresse e-mail.*
+*Au début de chaque soirée quizz, les chefs d'équipe viendront s'identifier chez M.Mertens et donnerons leur nom d'équipe du soir. Ils devront aussi indiquer le nombre de participants dans leur équipe (sans oublier de se compter lui même). A la fin de chaque soirée, le nombre de points accumuler par l'équipe sera ajouter au profil du chef d'équipe. Ainsi, le suivi des équipes sera moins hasardeux*
 
 #### Exigences
 
