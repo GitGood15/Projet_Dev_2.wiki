@@ -110,10 +110,12 @@ Les règles métier sont les informations relatives au domaine du projet, qui de
 
 *Exemples :*
 
-- *RM-xx : Une période de cours dure 60 minutes.*
-- *RM-xx : Un employé a droit à 25 jours de congé par an.*
-- *RM-xx : Une réservation peut être annulée sans frais jusqu'à 24h à l'avance.*
-- *RM-xx : Les enfants de moins de 12 ans voyagent gratuitement.*
+- *RM-01 : Une partie dure environ 2H30, cette partie est divisée en 8 manches de 10 questions.*
+- *RM-02 : La soirée quizz se déroulera chaque mardi de 20H à 22H30.*
+- *RM-03 : Une équipe est représentée par un nom ainsi que un captiaine.*
+- *RM-04 : Une équipe peut changer de nom, elle reste la même équipe et son historique est conservé.*
+- *RM-04 : Une équipe peut changer de nom, elle reste la même équipe et son historique est conservé.*
+- *RM-04 : Une équipe peut changer de nom, elle reste la même équipe et son historique est conservé.*
 
 Où placer une règle métier ?
 
