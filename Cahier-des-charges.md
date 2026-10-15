@@ -261,14 +261,50 @@ __*La fonctionnalité F-02*__
 
 ### F-03 — Organiser une soirée
 
+**M.Mertens :** **Souhaitable :**
+
+#### Description
+*Pouvoir personnaliser une partie de Quizz en modifiant le nombre de manche, le nombre de questions par manche et quelles manches spéciales seront choisies. Choisir quelle équipe joue*
+#### Exigences
+- *EF-03.1 M.Mertens peut décider du nombre de manches par partie.*
+- *EF-03.2 M.Mertens peut décider du nombre de questions par manche.*
+- *EF-03.3 M.Mertens note les équipes participantes à la partie.*
+
+#### Critères d'acceptation
+- *EF-03.3 Une équipe ne peut pas rejoindre la même partie plusieurs fois.*
+
+#### Données impliquées
+__*La fonctionnalité F-03*__
+- *Parametré le nombre de manche (D-03)*
+- *Parametré le nombre de question par manche (D-03)*
+- *Inscrire les équipes participantes à la partie (D-01)*
+- *Crée une partie (D-03)*
+
+
+#### Maquettes
+
+
+### F-04 — Encoder les scores
+
 **M.Mertens :** **Indispensable :**
 
 #### Description
-
+*Les scores de chaque équipe seront encodés par M.Mertens à la fin de chaque manche après la correction par les équipes elles-mêmes. M.Mertens aura le pouvoir d'afficher ou non le classement quand il le souhaite.*
 #### Exigences
+- *EF-04.1 M.Mertens encode les scores de chaque équipes à la fin de chaque manche*
+- *EF-4.2 M.Mertens doit pouvoir modifier les scores après les avoir entré en cas d'erreurs*
+- *EF-4.3 M.Mertens doit pouvoir afficher/cacher le classement quand il le souhaite durant la partie*
+- *EF_4.4 A la fin de la partie, les points accumulés par les équipes sont ajouté au profil du chef d'équipe pour les sauvegarder*
+
+#### Critères d'acceptation
 
 
 #### Données impliquées
+__*La fonctionnalité F-04*__
+- *Comptabiliser les scores des équipes (D-04)*
+- *Modifier les scores en cas d'erreur lors de l'encodage (D-04)*
+- *Ajouter le score total de l'équipe au profil du chef d'équipe pour les sauvegarder (D-01)*
+
 
 #### Maquettes
 
