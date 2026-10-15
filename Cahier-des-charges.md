@@ -217,36 +217,24 @@ Pour définir le MVP : Listez la ou les fonctionnalités (ID et descriptif court
 *Au début de chaque soirée quizz, les chefs d'équipe viendront s'identifier chez M.Mertens et donnerons leur nom d'équipe du soir. Ils devront aussi indiquer le nombre de participants dans leur équipe (sans oublier de se compter lui même). A la fin de chaque soirée, le nombre de points accumuler par l'équipe sera ajouter au profil du chef d'équipe. Ainsi, le suivi des équipes sera moins hasardeux*
 
 #### Exigences
-
-- *EF-01.1 Le système affiche au patient les créneaux disponibles.*
-- *EF-01.2 Le système ne permet pas la réservation moins de deux heures avant le rendez-vous (RM-06).*
-- *EF-01.3 Un patient ne peut avoir qu'un seul rendez-vous à venir (RM-07).*
-- *EF-01.4 Le patient doit sélectionner un type de rendez-vous pour pouvoir valider la réservation.*
-- *EF-01.5 Le patient doit indiquer son nom et son adresse e-mail.*
-- *...*
+- *EF-01.0 Les chefs d'équipe non-inscrit dans le programme vont chez M.Mertens pour qu'il les enregistre dans le système.*
+- *EF-01.1 Les chefs d'équipe vont s'identifier chez M.Mertens.*
+- *EF-01.2 M.Mertens encode le nom de l'équipe pour la soirée.*
+- *EF-01.3 M.Mertens encode le nombre de joueurs présents dans l'équipe (ne pas oublier de compter le chef).*
+- *EF-01.4 A la fin de la partie, les points des équipes sont ajouté aux profiles des chef d'équipes.*
 
 #### Critères d'acceptation
 
-Les critères d'acceptation décrivent comment on vérifiera que les exigences sont satisfaites. Ils serviront lors de la vérification du projet par le client (phase de recette). Chaque critère décrit une situation concrète et le résultat attendu.
-
-**Au minimum un critère par exigence des fonctionnalités indispensables.** Pensez aux cas limites : que se passe-t-il exactement à la frontière d'une règle ?
-
-- *EF-01.2 : L'utilisateur souhaite prendre rendez-vous en urgence, pour le jour même. Il est 10h00. Deux créneaux sont libres : un à 11h00 et un à 17h00. Seul le créneau de 17h00 est réservable par l'utilisateur.*
-- *EF-01.3 : Un patient qui a déjà un rendez-vous à venir tente d'en réserver un second : la réservation est refusée, avec un message qui lui indique son rendez-vous existant.*
-- *...*
-
+- *EF-01.0 : Une personne non-inscrite souhaiterait participer à la soirée quizz avec son équipe. Elle se rend chez M.Mertens et il l'enregistre dans le programme*
+-*EF-01.1 : Un chef d'équipe déjà inscrit se rend chez M.Mertens et s'identifie chez lui.*
 #### Données impliquées
 
-Indique les données du référentiel (section 2.5) utilisées par la fonctionnalité, et l'opération effectuée.
 
-*Exemple : la fonctionnalité F-01 *
-- *consulte l'agenda du médecin (D-03) : rendez-vous déjà encodés et indisponibilités ;*
-- *crée un rendez-vous (D-02) ;*
-- *crée ou met à jour la fiche patient (D-01) : nom et adresse e-mail.*
+*la fonctionnalité F-01 *
+- *Crée un nouveau chef d'équipe (D-01);*
+- *Identifié un chef d'équipe (D-01); *
+- *Changer le nom de l'équipe (D-01);*
 
-#### Maquettes
-
-Éventuellement, maquettes des écrans d'encodage ou d'affichage. Elles illustrent le besoin ; elles n'imposent pas le design final, sauf accord explicite du client.
 
 ### F-02 — Nom de la fonctionnalité
 
