@@ -165,7 +165,19 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 **D-05 Championnat annuel**
 
+* _Contenue :_ équipes, résultats des soirées et points de championnat.
+* _Calcul :_ classement établi sur base des dix meilleurs résultats de chaque équipe.
+
+| *Opération* | *Acteur* | *Fonctionnalité* |
+| --- | --- | --- |
+| Mise à jour du classement | --- | --- |
+| Consultation du classement  | --- | --- |
+
 **D-06 Sauvegarde**
+
+* _Contenu :_ données de l’application.
+* _Destination :_ ordinateur du café et clé USB pour les sauvegardes manuelles.
+* _Fonctionnement :_ sauvegarde automatique pendant l’utilisation et rappel pour effectuer une sauvegarde manuelle à la fin de chaque soirée.
 
 # 3. Exigences
 
