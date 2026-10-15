@@ -225,26 +225,48 @@ Pour définir le MVP : Listez la ou les fonctionnalités (ID et descriptif court
 
 #### Critères d'acceptation
 
-- *EF-01.0 : Une personne non-inscrite souhaiterait participer à la soirée quizz avec son équipe. Elle se rend chez M.Mertens et il l'enregistre dans le programme*
--*EF-01.1 : Un chef d'équipe déjà inscrit se rend chez M.Mertens et s'identifie chez lui.*
+- *EF-01.0 : Une personne non-inscrite souhaiterait participer à la soirée quizz avec son équipe. Elle se rend chez M.Mertens et il l'enregistre dans le programme.*
+- *EF-01.1 : Un chef d'équipe déjà inscrit se rend chez M.Mertens et s'identifie chez lui.*
 #### Données impliquées
 
 
-*la fonctionnalité F-01 *
+__*La fonctionnalité F-01*__
 - *Crée un nouveau chef d'équipe (D-01);*
 - *Identifié un chef d'équipe (D-01);*
 - *Changer le nom de l'équipe (D-01);*
 
 
-### F-02 — Nom de la fonctionnalité
+### F-02 — Gérer et importer les question
 
-**Acteur(s) :** **Priorité :**
+**M.Mertens :** **Indispensable :**
+
+#### Description
+*Permet à M.Mertens d'encoder ses questions dans le programme ou de les retirer si besoin. Les réponses aussi doivent-être encoder avec la question. On demande aussi le niveau de difficulté de la question, de 1 à 3. Aussi, lorsqu'une question est posée, elle ne pourra plus être choisit avant 1 an.*
+#### Exigences
+- *EF-02.1 M.Mertens doit pouvoir encoder des questions ainsi que leur réponse, en précisant le niveau de difficulté allant de 1 à 3, en dehors d'une partie.*
+- *EF-02.2 M.Mertens doit pouvoir supprimé une question du programme en dehors d'une partie.*
+- *EF-02.3 Une question posée ne peut plus revenir avant 1 an.*
+#### Critères d'acceptation
+- *EF-02.1 Si M.Mertens tente d'ajouter une question au programme durant une partie, le programme l'empêchera et lui rappellera qu'il faut attendre la fin de la partie avant de pouvoir en ajouter une*
+- *EF-02.2 Si M.Mertens tente de supprimer une question du programme durant une partie, le programme l'empêchera et lui rappellera qu'il faut attendre la fin de la partie avant de pouvoir en supprimer une*
+- *EF-02.3 Si une question est posé, elle sera retenue par le programme et ne sera plus posée avant 1 an.*
+#### Données impliquées
+__*La fonctionnalité F-02*__
+- *Ajouter une question au programme (D-02)*
+- *Retirer une question du programme (D-02)*
+- *Retenir les questions posées et ne plus les utiliser avant 1 an (D-02)*
+#### Maquettes
+
+
+
+### F-03 — Organiser une soirée
+
+**M.Mertens :** **Indispensable :**
 
 #### Description
 
 #### Exigences
 
-#### Critères d'acceptation
 
 #### Données impliquées
 
