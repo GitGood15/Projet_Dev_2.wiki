@@ -162,8 +162,8 @@ Ce tableau reprend la liste de toutes les fonctionnalités, avec les intervenant
 
 | ID     | Fonctionnalité            | Acteur(s) | Priorité        |
 | ------ | ------------------------- | --------- | --------------- |
-| *F-01* | *Réserver un rendez-vous* | *Patient* | *Indispensable* |
-| *F-02* | *...*                     | *...*     | *...*           |
+| *F-01* | *Gérer les équipes        | *M.Mertens* | *Indispensable* |
+| *F-02* | *Gérer et importer les question* | *...*     | *...*           |
 | *F-03* | *...*                     | *...*     | *...*           |
 | *F-04* | *...*                     | *...*     | *...*           |
 | *F-05* | *...*                     | *...*     | *...*           |
