@@ -125,14 +125,47 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 ## 2.5. Données
 
-> ***D-02 Rendez-vous*** *Contenu : date, heure, type de rendez-vous (voir RM-05),patient  concerné (D-01).* *Volume : environ 30 rendez-vous par jour.* *Conservation : 5 ans (obligation légale du cabinet médical).*
-> 
-> | *Opération* | *Acteur* | *Fonctionnalité* |
-> | --- | --- | --- |
-> | *Créer* | *Patient, secrétariat* | *F-01, F-04* |
-> | *Consulter* | *Patient (ses rendez-vous), médecin, secrétariat* | *F-02, F-03* |
-> | *Annuler* | *Patient (jusqu'à 24h avant), secrétariat* | *F-02, F-04* |
-> | *Modifier* | *— (on annule puis on reprend un rendez-vous)* | *—* |
+**D-01 Équipe**
+
+_Contenue :_ identifiant unique, nom de l'équipe et capitaine.
+_Volume :_ environ 10 à 16 équipes par soirée.
+_Origine :_ équipes créées ou encodées au début de chaque soirée.
+_Conservation :_ l'identifiant permet de conserver l'historique des résultats malgré les changements de nom ou de capitaine.
+
+**D-02 Question**
+
+_Contenue :_ énoncé, réponse attendue, thème, niveau de difficulté et historique d’utilisation.
+_Origine :_ questions créées par M. Mertens ou reçues dans des fichiers PowerPoint ou Excel.
+_Conservation :_ les questions sont conservées pour éviter leur réutilisation pendant un an après leur utilisation.
+
+**D-03 Soirée quiz**
+
+_Contenue :_ date, équipes participantes, manches et résultats.
+
+| *Opération* | *Acteur* | *Fonctionnalité* |
+| --- | --- | --- |
+| Création | --- | --- |
+| Consultation | --- | --- |
+| Suivi des résultats d'une soirée | --- | --- |
+
+_Conservation :_ les résultats sont conservés pour permettre le calcul du championnat annuel.
+
+**D-04 Score**
+
+_Contenue :_ équipe concernée, manche, points obtenus et, pour la manche à miser, mise et résultat de la question.
+
+| *Opération* | *Acteur* | *Fonctionnalité* |
+| --- | --- | --- |
+| Encodage | --- | --- |
+| Calcul automatique | --- | --- |
+| Consultation | --- | --- |
+| Correction | --- | --- |
+
+_Particularité :_ le classement de la soirée est actualisé automatiquement après chaque modification des scores.
+
+**D-05 Championnat annuel**
+
+**D-06 Sauvegarde**
 
 # 3. Exigences
 
