@@ -195,7 +195,10 @@ Une exigence est une condition **précise et vérifiable** que le système doit 
 | *F-03* | *Organiser une soirée*    | *M.Mertens*| *Souhaitable*|
 | *F-04* | *Encoder les scores ainsi que les résultats*| *M.Mertens*| *Indispensable*|
 | *F-05* | *Consulter le classement d'une soirée*| *M.Mertens*| *Indispensable* |
-| *F-06* | *Sauvegarder,restaurer ou annuler la dernière modification* | *M.Mertens*| *Souhaitable* |
+| *F-06* | *Gérer le championnat annuel*| *M.Mertens*| *Indispensable* |
+| *F-07* | *Gérer les manches à miser*| *M.Mertens*| *Indispensable* |
+| *F-08* | *Sauvegarder et restaurer les données*| *M.Mertens*| *Indispensable* |
+| *F-09* | *Annuler la dernière modification* | *M.Mertens*| *Souhaitable* |
 
 
 
