@@ -127,25 +127,20 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 **D-01 Équipe**
 
-_Contenue :_ identifiant unique, nom de l'équipe et capitaine.
-
-_Volume :_ environ 10 à 16 équipes par soirée.
-
-_Origine :_ équipes créées ou encodées au début de chaque soirée.
-
-_Conservation :_ l'identifiant permet de conserver l'historique des résultats malgré les changements de nom ou de capitaine.
+* _Contenue :_ identifiant unique, nom de l'équipe et capitaine.
+* _Volume :_ environ 10 à 16 équipes par soirée.
+* _Origine :_ équipes créées ou encodées au début de chaque soirée.
+* _Conservation :_ l'identifiant permet de conserver l'historique des résultats malgré les changements de nom ou de capitaine.
 
 **D-02 Question**
 
-_Contenue :_ énoncé, réponse attendue, thème, niveau de difficulté et historique d’utilisation.
-
-_Origine :_ questions créées par M. Mertens ou reçues dans des fichiers PowerPoint ou Excel.
-
-_Conservation :_ les questions sont conservées pour éviter leur réutilisation pendant un an après leur utilisation.
+* _Contenue :_ énoncé, réponse attendue, thème, niveau de difficulté et historique d’utilisation.
+* _Origine :_ questions créées par M. Mertens ou reçues dans des fichiers PowerPoint ou Excel.
+* _Conservation :_ les questions sont conservées pour éviter leur réutilisation pendant un an après leur utilisation.
 
 **D-03 Soirée quiz**
 
-_Contenue :_ date, équipes participantes, manches et résultats.
+* _Contenue :_ date, équipes participantes, manches et résultats.
 
 | *Opération* | *Acteur* | *Fonctionnalité* |
 | --- | --- | --- |
@@ -153,11 +148,11 @@ _Contenue :_ date, équipes participantes, manches et résultats.
 | Consultation | --- | --- |
 | Suivi des résultats d'une soirée | --- | --- |
 
-_Conservation :_ les résultats sont conservés pour permettre le calcul du championnat annuel.
+* _Conservation :_ les résultats sont conservés pour permettre le calcul du championnat annuel.
 
 **D-04 Score**
 
-_Contenue :_ équipe concernée, manche, points obtenus et, pour la manche à miser, mise et résultat de la question.
+* _Contenue :_ équipe concernée, manche, points obtenus et, pour la manche à miser, mise et résultat de la question.
 
 | *Opération* | *Acteur* | *Fonctionnalité* |
 | --- | --- | --- |
@@ -166,7 +161,7 @@ _Contenue :_ équipe concernée, manche, points obtenus et, pour la manche à mi
 | Consultation | --- | --- |
 | Correction | --- | --- |
 
-_Particularité :_ le classement de la soirée est actualisé automatiquement après chaque modification des scores.
+* _Particularité :_ le classement de la soirée est actualisé automatiquement après chaque modification des scores.
 
 **D-05 Championnat annuel**
 
