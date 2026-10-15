@@ -128,14 +128,19 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 **D-01 Équipe**
 
 _Contenue :_ identifiant unique, nom de l'équipe et capitaine.
+
 _Volume :_ environ 10 à 16 équipes par soirée.
+
 _Origine :_ équipes créées ou encodées au début de chaque soirée.
+
 _Conservation :_ l'identifiant permet de conserver l'historique des résultats malgré les changements de nom ou de capitaine.
 
 **D-02 Question**
 
 _Contenue :_ énoncé, réponse attendue, thème, niveau de difficulté et historique d’utilisation.
+
 _Origine :_ questions créées par M. Mertens ou reçues dans des fichiers PowerPoint ou Excel.
+
 _Conservation :_ les questions sont conservées pour éviter leur réutilisation pendant un an après leur utilisation.
 
 **D-03 Soirée quiz**
