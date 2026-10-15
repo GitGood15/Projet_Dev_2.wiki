@@ -115,12 +115,6 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 - *RM-07 : Le classement final est établi selon le nombre de points accumulés à chaque manche.*
 - *RM-08 : Si 2 équipes sont à égalité une question subsidiaire sort pour départager les équipes.*
 
-Où placer une règle métier ?
-
-- Si elle concerne **plusieurs fonctionnalités**, elle est décrite ici, avec un identifiant, et les exigences y font référence.
-- Si elle ne concerne **qu'une seule fonctionnalité**, elle peut être décrite directement dans les exigences de cette fonctionnalité.
-
-Une règle ne doit jamais être décrite à deux endroits.
 
 ## 2.5. Données
 
