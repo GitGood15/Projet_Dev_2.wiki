@@ -116,6 +116,8 @@ Les règles métier sont les informations relatives au domaine du projet, qui de
 - *RM-04 : Une équipe peut changer de nom, elle reste la même équipe et son historique est conservé.*
 - *RM-05 : Une question a un délais de un an avant de pouvoir être reposée.*
 - *RM-06 : Les équipes corrigent les réponses des autres et les scores sont ensuite encodés dans l'application.*
+- *RM-07 : Le classement final est établi selon le nombre de points accumulés à chaque manche.*
+- *RM-07 : Le classement final est établi selon le nombre de points accumulés à chaque manche.*
 
 Où placer une règle métier ?
 
