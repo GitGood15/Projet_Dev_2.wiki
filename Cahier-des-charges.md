@@ -124,20 +124,6 @@ Une règle ne doit jamais être décrite à deux endroits.
 
 ## 2.5. Données
 
-Cette section est le référentiel des informations gérées par le système. Chaque donnée est décrite **une seule fois** ici ; les fonctionnalités y font ensuite référence.
-
-On décrit les informations telles que le client les voit, pas leur stockage technique : pas de tables, de types SQL ni de choix de base de données (cela relève de la conception).
-
-Pour chaque donnée, préciser :
-
-- son contenu (les informations qui la composent) et les règles qui s'y appliquent (unicité, champs facultatifs, formats) ;
-- les volumes attendus ;
-- son origine : saisie dans le système, ou reprise de données existantes (ex : un fichier Excel du client à importer) ;
-- sa durée de conservation et son niveau de confidentialité ;
-- les opérations permises : quel acteur, par quelle fonctionnalité. Nommez les opérations en termes métier : on *annule* une réservation, on *désactive* un compte, on *anonymise* des données personnelles... plutôt que de les « supprimer ».
-
-*Exemple :*
-
 > ***D-02 Rendez-vous*** *Contenu : date, heure, type de rendez-vous (voir RM-05),patient  concerné (D-01).* *Volume : environ 30 rendez-vous par jour.* *Conservation : 5 ans (obligation légale du cabinet médical).*
 > 
 > | *Opération* | *Acteur* | *Fonctionnalité* |
@@ -262,7 +248,7 @@ Attention : une technologie ne figure ici que si elle est **réellement imposée
 
 # 5. Budget
 
-Quel est le budget (éventuellement en heures de travail) prévu pour ce projet ?
+Le développement de ce projet ce fait dans le cadre d'un projet étudiant, il n'y'a donc pas de coût à prévoir pour le gérant du bar. La charge de travail est encore à être déterminée.
 
 # 6. Livrables et planning
 
