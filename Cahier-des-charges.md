@@ -163,10 +163,10 @@ Ce tableau reprend la liste de toutes les fonctionnalités, avec les intervenant
 | ID     | Fonctionnalité            | Acteur(s) | Priorité        |
 | ------ | ------------------------- | --------- | --------------- |
 | *F-01* | *Gérer les équipes        | *M.Mertens* | *Indispensable* |
-| *F-02* | *Gérer et importer les question* | *...*     | *...*           |
-| *F-03* | *...*                     | *...*     | *...*           |
-| *F-04* | *...*                     | *...*     | *...*           |
-| *F-05* | *...*                     | *...*     | *...*           |
+| *F-02* | *Gérer et importer les question* | *M.Mertens*     | *indispensable*|
+| *F-03* | *Organiser une soirée*    | *M.Mertens*| *...*          |
+| *F-04* | *Encoder les scores ainsi que les résultats* *M.Mertens*| *...*          |
+| *F-05* | *...*                     | *M.Mertens*| *...*          |
 
 
 Priorités : **indispensable**, **souhaitable**, **optionnelle** (si le temps le permet).
