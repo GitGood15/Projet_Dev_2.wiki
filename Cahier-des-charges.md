@@ -111,13 +111,13 @@ Les règles métier sont les informations relatives au domaine du projet, qui de
 *Exemples :*
 
 - *RM-01 : Une partie dure environ 2H30, cette partie est divisée en 8 manches de 10 questions.*
-- *RM-02 : La soirée quizz se déroulera chaque mardi de 20H à 22H30.*
-- *RM-03 : Une équipe est représentée par un nom ainsi que un captiaine.*
+- *RM-02 : La soirée quiz se déroulera chaque mardi de 20H à 22H30.*
+- *RM-03 : Une équipe est représentée par un nom ainsi qu'un capitaine.*
 - *RM-04 : Une équipe peut changer de nom, elle reste la même équipe et son historique est conservé.*
-- *RM-05 : Une question a un délais de un an avant de pouvoir être reposée.*
+- *RM-05 : Une question a un délais d'un an avant de pouvoir être reposée.*
 - *RM-06 : Les équipes corrigent les réponses des autres et les scores sont ensuite encodés dans l'application.*
 - *RM-07 : Le classement final est établi selon le nombre de points accumulés à chaque manche.*
-- *RM-07 : Le classement final est établi selon le nombre de points accumulés à chaque manche.*
+- *RM-08 : Si 2 équipes sont à égalité une question subsidiaire sort pour départager les équipes.*
 
 Où placer une règle métier ?
 
