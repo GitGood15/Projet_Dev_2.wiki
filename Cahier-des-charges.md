@@ -232,7 +232,7 @@ Pour définir le MVP : Listez la ou les fonctionnalités (ID et descriptif court
 
 *la fonctionnalité F-01 *
 - *Crée un nouveau chef d'équipe (D-01);*
-- *Identifié un chef d'équipe (D-01); *
+- *Identifié un chef d'équipe (D-01);*
 - *Changer le nom de l'équipe (D-01);*
 
 
