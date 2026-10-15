@@ -164,9 +164,9 @@ Ce tableau reprend la liste de toutes les fonctionnalités, avec les intervenant
 | ------ | ------------------------- | --------- | --------------- |
 | *F-01* | *Réserver un rendez-vous* | *Patient* | *Indispensable* |
 | *F-02* | *...*                     | *...*     | *...*           |
-| *F-02* | *...*                     | *...*     | *...*           |
-| *F-02* | *...*                     | *...*     | *...*           |
-| *F-02* | *...*                     | *...*     | *...*           |
+| *F-03* | *...*                     | *...*     | *...*           |
+| *F-04* | *...*                     | *...*     | *...*           |
+| *F-05* | *...*                     | *...*     | *...*           |
 
 
 Priorités : **indispensable**, **souhaitable**, **optionnelle** (si le temps le permet).
