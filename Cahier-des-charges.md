@@ -3,12 +3,6 @@ creation-date: 2026-10-11
 ---
 # Cahier des charges - Application gestion d'une soirée quiz
 
-*Dans ce template, seuls les titres sont à conserver : supprimez les explications et les exemples avant d'y ajouter le contenu propre à votre projet*
-
-*Bien que divers exemples dans différents domaines sont présentés dans ce document, l'exemple principal utilisé concerne un système de prise de rendez-vous dans un cabinet médical.*  
-
-*Ce template a été rédigé le 27/09/2026 par V. Van den Schrieck dans sa version initiale, et corrigé/amélioré par interaction avec l'outil IA Claude Opus 5.5. (Moyen) le même jour (détection des incohérences et typos + diverses suggestions dont l'usage d'une convention d'identification)
-
 # Informations sur le document
 
 - **Titre :** Application de gestion d'une soirée quiz
@@ -250,14 +244,14 @@ __*La fonctionnalité F-01*__
 - *EF-02.2 M.Mertens doit pouvoir supprimé une question du programme en dehors d'une partie.*
 - *EF-02.3 Une question posée ne peut plus revenir avant 1 an.*
 #### Critères d'acceptation
-- *EF-02.1 Si M.Mertens tente d'ajouter une question au programme durant une partie, le programme l'empêchera et lui rappellera qu'il faut attendre la fin de la partie avant de pouvoir en ajouter une*
-- *EF-02.2 Si M.Mertens tente de supprimer une question du programme durant une partie, le programme l'empêchera et lui rappellera qu'il faut attendre la fin de la partie avant de pouvoir en supprimer une*
+- *EF-02.1 Si M.Mertens tente d'ajouter une question au programme durant une partie, le programme l'empêchera et lui rappellera qu'il faut attendre la fin de la partie avant de pouvoir en ajouter une.*
+- *EF-02.2 Si M.Mertens tente de supprimer une question du programme durant une partie, le programme l'empêchera et lui rappellera qu'il faut attendre la fin de la partie avant de pouvoir en supprimer une.*
 - *EF-02.3 Si une question est posé, elle sera retenue par le programme et ne sera plus posée avant 1 an.*
 #### Données impliquées
 __*La fonctionnalité F-02*__
-- *Ajouter une question au programme (D-02)*
-- *Retirer une question du programme (D-02)*
-- *Retenir les questions posées et ne plus les utiliser avant 1 an (D-02)*
+- *Ajouter une question au programme (D-02).*
+- *Retirer une question du programme (D-02).*
+- *Retenir les questions posées et ne plus les utiliser avant 1 an (D-02).*
 #### Maquettes
 
 
@@ -267,7 +261,7 @@ __*La fonctionnalité F-02*__
 **M.Mertens :** **Souhaitable :**
 
 #### Description
-*Pouvoir personnaliser une partie de Quizz en modifiant le nombre de manche, le nombre de questions par manche et quelles manches spéciales seront choisies. Choisir quelle équipe joue*
+*Pouvoir personnaliser une partie de Quizz en modifiant le nombre de manche, le nombre de questions par manche et quelles manches spéciales seront choisies. Choisir quelle équipe joue la partie.*
 #### Exigences
 - *EF-03.1 M.Mertens peut décider du nombre de manches par partie.*
 - *EF-03.2 M.Mertens peut décider du nombre de questions par manche.*
@@ -278,10 +272,10 @@ __*La fonctionnalité F-02*__
 
 #### Données impliquées
 __*La fonctionnalité F-03*__
-- *Parametré le nombre de manche (D-03)*
-- *Parametré le nombre de question par manche (D-03)*
-- *Inscrire les équipes participantes à la partie (D-01)*
-- *Crée une partie (D-03)*
+- *Parametré le nombre de manche (D-03).*
+- *Parametré le nombre de question par manche (D-03).*
+- *Inscrire les équipes participantes à la partie (D-01).*
+- *Crée une partie (D-03).*
 
 
 #### Maquettes
@@ -294,22 +288,112 @@ __*La fonctionnalité F-03*__
 #### Description
 *Les scores de chaque équipe seront encodés par M.Mertens à la fin de chaque manche après la correction par les équipes elles-mêmes. M.Mertens aura le pouvoir d'afficher ou non le classement quand il le souhaite.*
 #### Exigences
-- *EF-04.1 M.Mertens encode les scores de chaque équipes à la fin de chaque manche*
-- *EF-4.2 M.Mertens doit pouvoir modifier les scores après les avoir entré en cas d'erreurs*
-- *EF-4.3 M.Mertens doit pouvoir afficher/cacher le classement quand il le souhaite durant la partie*
-- *EF_4.4 A la fin de la partie, les points accumulés par les équipes sont ajouté au profil du chef d'équipe pour les sauvegarder*
+- *EF-04.1 M.Mertens encode les scores de chaque équipes à la fin de chaque manche.*
+- *EF-04.2 M.Mertens doit pouvoir modifier les scores après les avoir entré en cas d'erreurs.*
+- *EF-04.3 M.Mertens doit pouvoir afficher/cacher le classement quand il le souhaite durant la partie.*
+- *EF-04.4 A la fin de la partie, les points accumulés par les équipes sont ajouté au profil du chef d'équipe pour les sauvegarder.*
+
 
 #### Critères d'acceptation
 
 
 #### Données impliquées
 __*La fonctionnalité F-04*__
-- *Comptabiliser les scores des équipes (D-04)*
-- *Modifier les scores en cas d'erreur lors de l'encodage (D-04)*
-- *Ajouter le score total de l'équipe au profil du chef d'équipe pour les sauvegarder (D-01)*
+- *Comptabiliser les scores des équipes (D-04).*
+- *Modifier les scores en cas d'erreur lors de l'encodage (D-04).*
+- *Ajouter le score total de l'équipe au profil du chef d'équipe pour les sauvegarder (D-01).*
+- *Montrer/cacher le classement durant la partie (D-04).*
 
 
 #### Maquettes
+
+### F-05 — Consulter le classement d'une soirée
+
+**M.Mertens :** **Indispensable :**
+
+#### Description
+*M.Mertens pourra consulter l'historique de ces soirées quiz. Il pourra voir quelle équipe y à participer, et combien de points ont eu ces équipes.*
+#### Exigences
+- *EF-05.1 L'historique des parties sera disponible via une interface.*
+- *EF-05.2 M.Mertens pourra effectuer ses recherches avec une date.*
+- *EF-05.3 M.Mertens pourra effectuer ses recherches avec le nom d'une équipe.*
+- *EF-05.4 M.Mertens pourra effectuer ses recherches avec le profil d'un chef d'équipe.*
+
+#### Critères d'acceptation
+
+
+#### Données impliquées
+__*La fonctionnalité F-05*__
+- *EF-05.1 Recherche via une interface (D-03).*
+- *EF-05.2 Recherche via une date (D-03).*
+- *EF-05.3 Recherche via le nom d'une équipe (D-03).*
+- *EF-05.4 Recherche via le profil d'un chef d'équipe (D-03).*
+
+
+
+#### Maquettes
+
+
+### F-06 — Gérer le championnat annuel
+
+**M.Mertens :** **Indispensable :**
+
+#### Description
+
+#### Exigences
+
+
+#### Critères d'acceptation
+
+
+#### Données impliquées
+__*La fonctionnalité F-06*__
+
+
+### F-07 — Gérer les manches à miser
+
+**M.Mertens :** **Indispensable :**
+
+#### Description
+
+#### Exigences
+
+
+#### Critères d'acceptation
+
+
+#### Données impliquées
+__*La fonctionnalité F-07*__
+
+### F-08 — Sauvegarder et restaurer les données
+**M.Mertens :** **Indispensable :**
+
+#### Description
+
+#### Exigences
+
+
+#### Critères d'acceptation
+
+
+#### Données impliquées
+__*La fonctionnalité F-08*__
+
+### F-09 — Gérer les manches à miser
+
+**M.Mertens :** **Souhaitable :**
+
+#### Description
+
+#### Exigences
+
+
+#### Critères d'acceptation
+
+
+#### Données impliquées
+__*La fonctionnalité F-09*__
+
 
 ## 3.2. Exigences non fonctionnelles
 
