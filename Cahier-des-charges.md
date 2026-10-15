@@ -118,6 +118,9 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 - *RM-10 : Lors de la manche à miser, chaque équipe mise entre 1 et 5 points par question. Une bonne réponse rapporte le montant misé et une mauvaise réponse le fait perdre.*
 - *RM-11 : Le nombre d'équipes participantes est généralement compris entre 10 et 16. Des équipes peuvent être ajoutées en cours de soirée.*
 - *RM-12 : Le classement du championnat annuel est calculé à partir des dix meilleurs résultats de chaque équipe.*
+- *RM-13 : Le classement d’une soirée attribue des points de championnat selon la position obtenue. Le premier reçoit 20 points et le dernier au minimum 5 points. Les règles exactes de répartition selon le nombre d’équipes restent à préciser.*
+- *RM-14 : Les données doivent être enregistrées automatiquement pendant l’utilisation. Une sauvegarde manuelle sur clé USB doit également être possible, avec un rappel à la fin de chaque soirée.*
+- *RM-15 : L’utilisateur doit pouvoir annuler sa dernière modification en cas d’erreur d’encodage.*
 
 
 ## 2.5. Données
