@@ -339,61 +339,70 @@ __*La fonctionnalité F-05*__
 **M.Mertens :** **Indispensable :**
 
 #### Description
-
+*M.Mertens a mit en place un championnat annuel visant à récompenser l'équipe ayant marqué le plus de points durant l'année. Le prix d'entrée au soirée quizz sert à alimenter une cagnotte afin de récompenser l'équipe championne.*
 #### Exigences
-
+- *EF-06.1 Lorsque qu'une soirée quizz est terminé, les points accumulés durant la soirée sont ajouté au profil du chef d'équipe.*
+- *EF-06.2 M.Mertens doit pouvoir décider quand le comptage de point par chef d'équipe aura lieu.*
+- *EF-06.3 Lorsque le championnat est fini, tout les points de tous les chefs d'équipes sont remis à zéro.*
 
 #### Critères d'acceptation
-
+- *EF-06.2 La sélection du gagnant ne peut avoir lieu qu'une fois par an.*
 
 #### Données impliquées
 __*La fonctionnalité F-06*__
-
+- *Comparer les points de tous les chefs d'équipe. (D-01)*
 
 ### F-07 — Gérer les manches à miser
 
 **M.Mertens :** **Indispensable :**
 
 #### Description
-
+*M.Mertens à mit en place cette manche pour ajouté du piment. Il n'y en a qu'une par soirée et elle consiste à ce que chaque équipe mise entre 1 et 5 points avant de pouvoir répondre à la question. Si elle gagne, elle gagne le nombre de points qu'elle a misés, sinon elle les perds. Cela implique qu'une équipe peut tomber en négatif.*
 #### Exigences
-
+- *EF-07.1 M.Mertens doit pouvoir lancer cette manche quand il se souhaite durant la soirée.*
+- *EF-07.2 Chaque équipe mise entre 1 et 5 points.*
+- *EF-07.3 L'équipe qui répond correctement gagne sa mise.*
+- *EF-07.4 L'équipe qui ne répond pas correctement perd sa mise.*
 
 #### Critères d'acceptation
-
+- *EF-7.2 Une équipe ayant 2 points peut quand même miser 5 points.*
+- *EF-7.4 Si l'équipe perd plus de points que ce qu'elle avait déjà, elle sera en négatif.*
 
 #### Données impliquées
 __*La fonctionnalité F-07*__
+- *Ajouter/retirer des points aux équipes (D-02).*
 
 ### F-08 — Sauvegarder et restaurer les données
 **M.Mertens :** **Indispensable :**
 
 #### Description
-
+*M.Mertens souhaite faire une sauvegarde quand il le souhaite et la mettre sur une clé USB. Cette sauvegarde prend en compte toute les stats des équipes, les scores, le classement, etc*
 #### Exigences
-
+- *EF-08.1 M.Mertens doit pouvoir faire une sauvegarde quand il le veut et autant de fois qu'il le souhaite.*
+- *EF-08.2 Les fichiers de sauvegardes sont envoyé sur la clé USB.*
 
 #### Critères d'acceptation
-
+- *EF-8.2 Une clé USB doit être branché sur l'ordi pour faire une sauvegarde.*
 
 #### Données impliquées
 __*La fonctionnalité F-08*__
+- *Faire une sauvegarde de toutes les données. (D-01, D-02, D-03, D-04, D-05)*
 
 ### F-09 — Annuler la dernière modification
 
 **M.Mertens :** **Souhaitable :**
 
 #### Description
-
+*En cas d'une erreur de manipulation, M.Mertens va pouvoir annuler la dernière modification et restaurer la version précédente.*
 #### Exigences
-
+- *EF-09.1 En cas d'erreur de manipulation, M.Mertens doit être capable d'annuler sa modification et de restaurer l'état précédent du programme.*
 
 #### Critères d'acceptation
 
 
 #### Données impliquées
 __*La fonctionnalité F-09*__
-
+- *Doit pouvoir annuler une modification (D-06)*
 
 ## 3.2. Exigences non fonctionnelles
 
