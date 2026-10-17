@@ -379,7 +379,7 @@ __*La fonctionnalité F-07*__
 #### Données impliquées
 __*La fonctionnalité F-08*__
 
-### F-09 — Gérer les manches à miser
+### F-09 — Annuler la dernière modification
 
 **M.Mertens :** **Souhaitable :**
 
