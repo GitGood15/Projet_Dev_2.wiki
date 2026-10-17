@@ -433,27 +433,29 @@ Le développement de ce projet ce fait dans le cadre d'un projet étudiant, il n
 
 ## 6.1. Livrables
 
-Ce qui sera remis au client : application, code source, documentation utilisateur, package installable, ...
+Le client M. Mertens souhaite avoir un exécutable prêt a l'emploi.
 
 ## 6.2. Échéances
 
-Les différentes échéances intermédiaires et finales du projet, sous forme d'un calendrier ou d'un diagramme de type Gantt.
+Le client récupèrera la version finale du projet courant la semaine du 7 décembre.
 
 ## 6.3. Retours vers le client
 
-Les moments prévus pour les démos et les échanges avec le client afin d'obtenir son feedback.
+Le client veux juste être tenu au courant de l'évolution du projet sur un rythme bimensuel.
 
 # 7. Validation du projet
 
 Sur quelles bases le client acceptera-t-il la livraison ?
 
-- Qui effectue la validation (recette), et à quel(s) moment(s) (MVP, versions intermédiaires, version finale) ?
-- Sur quelle base : (ex : les critères d'acceptation de la section 3, ou une version plus complète définie dans un autre document annexe, ou ...) 
-- Comment les anomalies sont-elles signalées et suivies ? Elles doivent citer l'identifiant de l'exigence concernée (ex : EF-01.3).
+Le client nous laissant carte blanche sur l'avancement, la validation de la version finale est effectuée par M. Mertens le 8 décembre.
+Les retours de M. Mertens des réunions bimensuelles sont traités en interne et discutés avec le client lors de la prochaine réunion.
+
+**-A FAIRE- Sur quelle base : (ex : les critères d'acceptation de la section 3, ou une version plus complète définie dans un autre document annexe, ou ...) **
+
 
 # 8. Maintenance *(optionnel)*
 
-Qui corrige les anomalies après la livraison, et pendant combien de temps ? Comment le client demande-t-il des évolutions ? Comment cela est-il facturé? 
+Aucune maintenance prévue étant donné la nature du projet.
 
 # 9. Questions ouvertes
 
