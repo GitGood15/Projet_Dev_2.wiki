@@ -121,57 +121,90 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 **D-01 Équipe**
 
-* _Contenue :_ identifiant unique, nom de l'équipe et capitaine.
+* _Contenue :_ identifiant unique, nom de l’équipe pour la soirée, chef d’équipe et nombre de participants.
 * _Volume :_ environ 10 à 16 équipes par soirée.
-* _Origine :_ équipes créées ou encodées au début de chaque soirée.
-* _Conservation :_ l'identifiant permet de conserver l'historique des résultats malgré les changements de nom ou de capitaine.
+* _Origine :_ chefs d’équipe déjà enregistrés ou créés par M. Mertens au début de leur participation.
+* _Conservation :_ les informations permettent de conserver l’historique des résultats d’un chef d’équipe, même si le nom de son équipe change.
+
+| *Opération* | *Acteur* | *Fonctionnalité* |
+| --- | --- | --- |
+| Créer un chef d’équipe | M. Mertens | F-01 |
+| Identifier un chef d’équipe | M. Mertens | F-01 |
+| Encoder le nom de l’équipe | M. Mertens | F-01 |
+| Encoder le nombre de participants | M. Mertens | F-01 |
+| Consulter l’historique des résultats | M. Mertens | F-05, F-06 |
 
 **D-02 Question**
 
-* _Contenue :_ énoncé, réponse attendue, thème, niveau de difficulté et historique d’utilisation.
+* _Contenue :_ énoncé, réponse attendue, thème, niveau de difficulté de 1 à 3 et historique d’utilisation.
 * _Origine :_ questions créées par M. Mertens ou reçues dans des fichiers PowerPoint ou Excel.
-* _Conservation :_ les questions sont conservées pour éviter leur réutilisation pendant un an après leur utilisation.
+* _Conservation :_ les questions utilisées sont conservées dans l’historique afin d’éviter leur réutilisation pendant un an.
+
+| Opération | Acteur | Fonctionnalité |
+|---|---|---|
+| Ajouter une question | M. Mertens | F-02 |
+| Consulter les questions | M. Mertens | F-02 |
+| Retirer une question du programme | M. Mertens | F-02 |
+| Importer des questions | M. Mertens | F-02 |
+| Enregistrer l’utilisation d’une question | Automatique | F-02 |
 
 **D-03 Soirée quiz**
 
-* _Contenue :_ date, équipes participantes, manches et résultats.
+* _Contenue :_ date, équipes participantes, nombre de manches, nombre de questions par manche et résultats de la soirée.
+* _Origine :_ soirées créées et configurées par M. Mertens.
+* _Conservation :_ les soirées sont conservées pour permettre la consultation de l’historique et le suivi du championnat annuel.
 
 | *Opération* | *Acteur* | *Fonctionnalité* |
 | --- | --- | --- |
-| Création | --- | --- |
-| Consultation | --- | --- |
-| Suivi des résultats d'une soirée | --- | --- |
-
-* _Conservation :_ les résultats sont conservés pour permettre le calcul du championnat annuel.
+| Créer une soirée | M. Mertens | F-03 |
+| Configurer le nombre de manches | M. Mertens | F-03 |
+| Configurer le nombre de questions par manche | M. Mertens | F-03 |
+| Inscrire les équipes participantes | M. Mertens | F-01, F-03 |
+| Consulter l’historique des soirées | M. Mertens | F-05 |
+| Rechercher une soirée par date | M. Mertens | F-05 |
+| Consulter les équipes et leurs résultats | M. Mertens | F-05 |
 
 **D-04 Score**
 
-* _Contenue :_ équipe concernée, manche, points obtenus et, pour la manche à miser, mise et résultat de la question.
+* _Contenue :_ équipe concernée, soirée, manche, points obtenus et, pour la manche à miser, mise et résultat de la question.
+* _Origine :_ scores encodés par M. Mertens à la fin de chaque manche après la correction des réponses.
+* _Particularité :_ le classement peut être affiché ou masqué pendant la soirée. Les scores peuvent être corrigés en cas d’erreur.
 
 | *Opération* | *Acteur* | *Fonctionnalité* |
 | --- | --- | --- |
-| Encodage | --- | --- |
-| Calcul automatique | --- | --- |
-| Consultation | --- | --- |
-| Correction | --- | --- |
-
-* _Particularité :_ le classement de la soirée est actualisé automatiquement après chaque modification des scores.
+| Encoder les scores | M. Mertens | F-04 |
+| Calculer les scores | Automatique | F-04, F-07 |
+| Consulter les résultats | M. Mertens | F-04, F-05 |
+| Modifier un score | M. Mertens | F-04 |
+| Afficher ou masquer le classement | M. Mertens | F-04 |
+| Ajouter les points au profil du chef d’équipe | Automatique | F-01, F-04, F-06 |
+| Ajouter ou retirer les points liés à une mise | Automatique | F-07 |
 
 **D-05 Championnat annuel**
 
-* _Contenue :_ équipes, résultats des soirées et points de championnat.
-* _Calcul :_ classement établi sur base des dix meilleurs résultats de chaque équipe.
+* _Contenue :_ chefs d’équipe, résultats des soirées et total des points du championnat.
+* _Calcul :_ le classement est établi à partir des points accumulés par les chefs d’équipe au cours de l’année, selon les règles définies pour le championnat.
+* _Conservation :_ les résultats sont conservés pour permettre le suivi du championnat annuel.
 
 | *Opération* | *Acteur* | *Fonctionnalité* |
 | --- | --- | --- |
-| Mise à jour du classement | --- | --- |
-| Consultation du classement  | --- | --- |
+| Mettre à jour les points du championnat | Automatique | F-06 |
+| Comparer les points des chefs d’équipe | Automatique | F-06 |
+| Consulter l’historique des résultats | M. Mertens | F-05, F-06 |
+| Déterminer le gagnant du championnat | M. Mertens | F-06 |
+| Remettre les points à zéro à la fin du championnat | Automatique, après validation | F-06 |
 
 **D-06 Sauvegarde**
 
-* _Contenu :_ données de l’application.
-* _Destination :_ ordinateur du café et clé USB pour les sauvegardes manuelles.
-* _Fonctionnement :_ sauvegarde automatique pendant l’utilisation et rappel pour effectuer une sauvegarde manuelle à la fin de chaque soirée.
+* _Contenu :_ données de l’application, notamment les équipes, les questions, les soirées, les scores et les résultats du championnat.
+* _Destination :_ clé USB connectée à l’ordinateur du café.
+* _Fonctionnement :_ M. Mertens peut effectuer une sauvegarde quand il le souhaite et autant de fois que nécessaire.
+
+| *Opération* | *Acteur* | *Fonctionnalité* |
+| --- | --- | --- |
+| Créer une sauvegarde | M. Mertens | F-08 |
+| Enregistrer la sauvegarde sur une clé USB | Automatique | F-08 |
+| Annuler la dernière modification | M. Mertens | F-09 |
 
 # 3. Exigences
 
