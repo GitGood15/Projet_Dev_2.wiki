@@ -1,7 +1,7 @@
 ---
 creation-date: 2026-10-11
 ---
-# Cahier des charges - Application gestion d'une soirée quiz
+# Cahier des charges - Application de gestion d'une soirée quiz
 
 # Informations sur le document
 
@@ -48,9 +48,9 @@ Cette organisation pose plusieurs problèmes :
 
 | Parties prenantes | Rôle |
 | --- | --- |
-| M. Mertens, Gérant du café | Client et utilisateur principal. Définit les besoins et valide la solution. |
+| M. Mertens, gérant du café | Client et utilisateur principal. Définit les besoins et valide la solution. |
 | Équipes participantes | Bénéficiaires indirects du système, grâce à un suivi plus fiable des scores.  |
-| Groupe 2TL1-1 (étudiants) | Prestataire. Réalise l'application |
+| Groupe 2TL1-1 (étudiants) | Prestataire. Réalise l'application. |
 
 **Grandes lignes du projet.** Développer une application permettant de gérer les équipes, les scores, les mises et les classements. PowerPoint sera conservé pour projeter les questions, les images et la musique. L'application fonctionnera sur l'ordinateur du café, sans dépendre d'Internet, et permettra de sauvegarder les données sur une clé USB.
 
@@ -71,9 +71,9 @@ Cette organisation pose plusieurs problèmes :
 
 ## 2.1. Vue d'ensemble du produit et de son environnement
 
-L'application sera utilisé par M. Mertens depuis l'ordinateur du Comptoir des Curieux. Elle permettra de gérer les équipes, les questions, les scores des soirées et le classement du championnat annuel.
+L'application sera utilisée par M. Mertens depuis l'ordinateur du Comptoir des Curieux. Elle permettra de gérer les équipes, les questions, les scores des soirées et le classement du championnat annuel.
 
-Le café utilise actuellement PowerPoint pour préparer et projeter les questions. Celui-ci sera conservé pour afficher les questions, les images et diffuser la musique. L'application fonctionnera localement, sans connexion internet obligatoire. Les données seront enregistrées automatiquement sur l'ordinateur et pourront être sauvegardées sur clé USB.
+Le café utilise actuellement PowerPoint pour préparer et projeter les questions. Celui-ci sera conservé pour afficher les questions, les images et diffuser la musique. L'application fonctionnera localement, sans connexion Internet obligatoire. Les données seront enregistrées automatiquement sur l'ordinateur et pourront être sauvegardées sur clé USB.
 
 ## 2.2. Profils utilisateurs (acteurs)
 
@@ -100,15 +100,15 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 ## 2.4. Règles métier
 
-- *RM-01 : Une partie dure environ 2H30, cette partie est divisée en 6 manches de 8 questions.*
-- *RM-02 : La soirée quiz se déroulera chaque mardi de 20H à 22H30.*
+- *RM-01 : Une partie dure environ 2 h 30, cette partie est divisée en 6 manches de 8 questions.*
+- *RM-02 : La soirée quiz se déroulera chaque mardi de 20 h à 22 h 30.*
 - *RM-03 : Une équipe est représentée par un nom ainsi qu'un capitaine.*
 - *RM-04 : Une équipe peut changer de nom, elle reste la même équipe et son historique est conservé.*
-- *RM-05 : Une question a un délais d'un an avant de pouvoir être reposée.*
+- *RM-05 : Une question a un délai d'un an avant de pouvoir être reposée.*
 - *RM-06 : Les équipes corrigent les réponses des autres et les scores sont ensuite encodés dans l'application.*
 - *RM-07 : Le classement final est établi selon le nombre de points accumulés à chaque manche.*
-- *RM-08 : Si 2 équipes sont à égalité une question subsidiaire sort pour départager les équipes.*
-- *RM-09 : Une bonne réponse rapporte 1 point. Une mauvaise réponse ne fait perdre aucun point, sauf dans les manche à miser.*
+- *RM-08 : Si 2 équipes sont à égalité, une question subsidiaire sort pour départager les équipes.*
+- *RM-09 : Une bonne réponse rapporte 1 point. Une mauvaise réponse ne fait perdre aucun point, sauf dans les manches à miser.*
 - *RM-10 : Lors de la manche à miser, chaque équipe mise entre 1 et 5 points par question. Une bonne réponse rapporte le montant misé et une mauvaise réponse le fait perdre.*
 - *RM-11 : Le nombre d'équipes participantes est généralement compris entre 10 et 16. Des équipes peuvent être ajoutées en cours de soirée.*
 - *RM-12 : Le classement du championnat annuel est calculé à partir des dix meilleurs résultats de chaque équipe.*
@@ -121,7 +121,7 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 **D-01 Équipe**
 
-* _Contenue :_ identifiant unique, nom de l’équipe pour la soirée, chef d’équipe et nombre de participants.
+* _Contenu :_ identifiant unique, nom de l’équipe pour la soirée, chef d’équipe et nombre de participants.
 * _Volume :_ environ 10 à 16 équipes par soirée.
 * _Origine :_ chefs d’équipe déjà enregistrés ou créés par M. Mertens au début de leur participation.
 * _Conservation :_ les informations permettent de conserver l’historique des résultats d’un chef d’équipe, même si le nom de son équipe change.
@@ -136,7 +136,7 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 **D-02 Question**
 
-* _Contenue :_ énoncé, réponse attendue, thème, niveau de difficulté de 1 à 3 et historique d’utilisation.
+* _Contenu :_ énoncé, réponse attendue, thème, niveau de difficulté de 1 à 3 et historique d’utilisation.
 * _Origine :_ questions créées par M. Mertens ou reçues dans des fichiers PowerPoint ou Excel.
 * _Conservation :_ les questions utilisées sont conservées dans l’historique afin d’éviter leur réutilisation pendant un an.
 
@@ -150,7 +150,7 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 **D-03 Soirée quiz**
 
-* _Contenue :_ date, équipes participantes, nombre de manches, nombre de questions par manche et résultats de la soirée.
+* _Contenu :_ date, équipes participantes, nombre de manches, nombre de questions par manche et résultats de la soirée.
 * _Origine :_ soirées créées et configurées par M. Mertens.
 * _Conservation :_ les soirées sont conservées pour permettre la consultation de l’historique et le suivi du championnat annuel.
 
@@ -166,7 +166,7 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 **D-04 Score**
 
-* _Contenue :_ équipe concernée, soirée, manche, points obtenus et, pour la manche à miser, mise et résultat de la question.
+* _Contenu :_ équipe concernée, soirée, manche, points obtenus et, pour la manche à miser, mise et résultat de la question.
 * _Origine :_ scores encodés par M. Mertens à la fin de chaque manche après la correction des réponses.
 * _Particularité :_ le classement peut être affiché ou masqué pendant la soirée. Les scores peuvent être corrigés en cas d’erreur.
 
@@ -182,7 +182,7 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 **D-05 Championnat annuel**
 
-* _Contenue :_ chefs d’équipe, résultats des soirées et total des points du championnat.
+* _Contenu :_ chefs d’équipe, résultats des soirées et total des points du championnat.
 * _Calcul :_ le classement est établi à partir des points accumulés par les chefs d’équipe au cours de l’année, selon les règles définies pour le championnat.
 * _Conservation :_ les résultats sont conservés pour permettre le suivi du championnat annuel.
 
@@ -217,15 +217,15 @@ Une exigence est une condition **précise et vérifiable** que le système doit 
 
 | ID     | Fonctionnalité            | Acteur(s) | Priorité        |
 | ------ | ------------------------- | --------- | --------------- |
-| *F-01* | *Gérer les équipes*       | *M.Mertens* | *Indispensable* |
-| *F-02* | *Gérer et importer les question* | *M.Mertens*| *Indispensable*|
-| *F-03* | *Organiser une soirée*    | *M.Mertens*| *Souhaitable*|
-| *F-04* | *Encoder les scores ainsi que les résultats*| *M.Mertens*| *Indispensable*|
-| *F-05* | *Consulter le classement d'une soirée*| *M.Mertens*| *Indispensable* |
-| *F-06* | *Gérer le championnat annuel*| *M.Mertens*| *Indispensable* |
-| *F-07* | *Gérer les manches à miser*| *M.Mertens*| *Indispensable* |
-| *F-08* | *Sauvegarder et restaurer les données*| *M.Mertens*| *Indispensable* |
-| *F-09* | *Annuler la dernière modification* | *M.Mertens*| *Souhaitable* |
+| *F-01* | *Gérer les équipes*       | *M. Mertens* | *Indispensable* |
+| *F-02* | *Gérer et importer les questions* | *M. Mertens*| *Indispensable*|
+| *F-03* | *Organiser une soirée*    | *M. Mertens*| *Souhaitable*|
+| *F-04* | *Encoder les scores ainsi que les résultats*| *M. Mertens*| *Indispensable*|
+| *F-05* | *Consulter le classement d'une soirée*| *M. Mertens*| *Indispensable* |
+| *F-06* | *Gérer le championnat annuel*| *M. Mertens*| *Indispensable* |
+| *F-07* | *Gérer les manches à miser*| *M. Mertens*| *Indispensable* |
+| *F-08* | *Sauvegarder et restaurer les données*| *M. Mertens*| *Indispensable* |
+| *F-09* | *Annuler la dernière modification* | *M. Mertens*| *Souhaitable* |
 
 
 
@@ -234,52 +234,52 @@ Une exigence est une condition **précise et vérifiable** que le système doit 
 Le Minimum Viable Product est la première itération du projet : elle doit contenir le minimum de fonctionnalités possibles permettant d'offrir une plus-value au client.  
 Ce MVP doit permettre une première démo rapide au client et/ou aux utilisateurs afin de tester si le projet part dans la bonne direction.  Il s'agit en quelque sorte d'un prototype.  
 
-Pour définir le MVP : Listez la ou les fonctionnalités (ID et descriptif court) qui vous paraissent les plus prioritaires en terme de "business value", tout en constituant un produit cohérent bien que minimal.  Justifiez ce choix.  
+Pour définir le MVP : Listez la ou les fonctionnalités (ID et descriptif court) qui vous paraissent les plus prioritaires en termes de "business value", tout en constituant un produit cohérent bien que minimal.  Justifiez ce choix.  
 
 ### F-01 — Gérer les équipes
 
-**Acteur(s) :** *M.Mertens* 
+**Acteur(s) :** *M. Mertens* 
 
 **Priorité :** *indispensable*
 
 #### Description
 
-*Au début de chaque soirée quizz, les chefs d'équipe viendront s'identifier chez M.Mertens et donnerons leur nom d'équipe du soir. Ils devront aussi indiquer le nombre de participants dans leur équipe (sans oublier de se compter lui même). A la fin de chaque soirée, le nombre de points accumuler par l'équipe sera ajouter au profil du chef d'équipe. Ainsi, le suivi des équipes sera moins hasardeux*
+*Au début de chaque soirée quiz, les chefs d'équipe viendront s'identifier chez M. Mertens et donneront leur nom d'équipe du soir. Ils devront aussi indiquer le nombre de participants dans leur équipe (sans oublier de se compter eux-mêmes). À la fin de chaque soirée, le nombre de points accumulés par l'équipe sera ajouté au profil du chef d'équipe. Ainsi, le suivi des équipes sera moins hasardeux.*
 
 #### Exigences
-- *EF-01.0 Les chefs d'équipe non-inscrit dans le programme vont chez M.Mertens pour qu'il les enregistre dans le système.*
-- *EF-01.1 Les chefs d'équipe vont s'identifier chez M.Mertens.*
-- *EF-01.2 M.Mertens encode le nom de l'équipe pour la soirée.*
-- *EF-01.3 M.Mertens encode le nombre de joueurs présents dans l'équipe (ne pas oublier de compter le chef).*
-- *EF-01.4 A la fin de la partie, les points des équipes sont ajouté aux profiles des chef d'équipes.*
+- *EF-01.0 Les chefs d'équipe non inscrits dans le programme vont chez M. Mertens pour qu'il les enregistre dans le système.*
+- *EF-01.1 Les chefs d'équipe vont s'identifier chez M. Mertens.*
+- *EF-01.2 M. Mertens encode le nom de l'équipe pour la soirée.*
+- *EF-01.3 M. Mertens encode le nombre de joueurs présents dans l'équipe (ne pas oublier de compter le chef).*
+- *EF-01.4 À la fin de la partie, les points des équipes sont ajoutés aux profils des chefs d'équipe.*
 
 #### Critères d'acceptation
 
-- *EF-01.0 : Une personne non-inscrite souhaiterait participer à la soirée quizz avec son équipe. Elle se rend chez M.Mertens et il l'enregistre dans le programme.*
-- *EF-01.1 : Un chef d'équipe déjà inscrit se rend chez M.Mertens et s'identifie chez lui.*
+- *EF-01.0 : Une personne non inscrite souhaiterait participer à la soirée quiz avec son équipe. Elle se rend chez M. Mertens et il l'enregistre dans le programme.*
+- *EF-01.1 : Un chef d'équipe déjà inscrit se rend chez M. Mertens et s'identifie chez lui.*
 #### Données impliquées
 
 
 __*La fonctionnalité F-01*__
-- *Crée un nouveau chef d'équipe (D-01);*
-- *Identifié un chef d'équipe (D-01);*
-- *Changer le nom de l'équipe (D-01);*
+- *Créer un nouveau chef d'équipe (D-01) ;*
+- *Identifier un chef d'équipe (D-01) ;*
+- *Changer le nom de l'équipe (D-01).*
 
 
-### F-02 — Gérer et importer les question
+### F-02 — Gérer et importer les questions
 
-**M.Mertens :** **Indispensable :**
+**M. Mertens :** **Indispensable :**
 
 #### Description
-*Permet à M.Mertens d'encoder ses questions dans le programme ou de les retirer si besoin. Les réponses aussi doivent-être encoder avec la question. On demande aussi le niveau de difficulté de la question, de 1 à 3. Aussi, lorsqu'une question est posée, elle ne pourra plus être choisit avant 1 an.*
+*Permet à M. Mertens d'encoder ses questions dans le programme ou de les retirer si besoin. Les réponses aussi doivent être encodées avec la question. On demande aussi le niveau de difficulté de la question, de 1 à 3. Aussi, lorsqu'une question est posée, elle ne pourra plus être choisie avant 1 an.*
 #### Exigences
-- *EF-02.1 M.Mertens doit pouvoir encoder des questions ainsi que leur réponse, en précisant le niveau de difficulté allant de 1 à 3, en dehors d'une partie.*
-- *EF-02.2 M.Mertens doit pouvoir supprimé une question du programme en dehors d'une partie.*
+- *EF-02.1 M. Mertens doit pouvoir encoder des questions ainsi que leur réponse, en précisant le niveau de difficulté allant de 1 à 3, en dehors d'une partie.*
+- *EF-02.2 M. Mertens doit pouvoir supprimer une question du programme en dehors d'une partie.*
 - *EF-02.3 Une question posée ne peut plus revenir avant 1 an.*
 #### Critères d'acceptation
-- *EF-02.1 Si M.Mertens tente d'ajouter une question au programme durant une partie, le programme l'empêchera et lui rappellera qu'il faut attendre la fin de la partie avant de pouvoir en ajouter une.*
-- *EF-02.2 Si M.Mertens tente de supprimer une question du programme durant une partie, le programme l'empêchera et lui rappellera qu'il faut attendre la fin de la partie avant de pouvoir en supprimer une.*
-- *EF-02.3 Si une question est posé, elle sera retenue par le programme et ne sera plus posée avant 1 an.*
+- *EF-02.1 Si M. Mertens tente d'ajouter une question au programme durant une partie, le programme l'en empêchera et lui rappellera qu'il faut attendre la fin de la partie avant de pouvoir en ajouter une.*
+- *EF-02.2 Si M. Mertens tente de supprimer une question du programme durant une partie, le programme l'en empêchera et lui rappellera qu'il faut attendre la fin de la partie avant de pouvoir en supprimer une.*
+- *EF-02.3 Si une question est posée, elle sera retenue par le programme et ne sera plus posée avant 1 an.*
 #### Données impliquées
 __*La fonctionnalité F-02*__
 - *Ajouter une question au programme (D-02).*
@@ -291,24 +291,24 @@ __*La fonctionnalité F-02*__
 
 ### F-03 — Organiser une soirée
 
-**M.Mertens :** **Souhaitable :**
+**M. Mertens :** **Souhaitable :**
 
 #### Description
-*Pouvoir personnaliser une partie de Quizz en modifiant le nombre de manche, le nombre de questions par manche et quelles manches spéciales seront choisies. Choisir quelle équipe joue la partie.*
+*Pouvoir personnaliser une partie de quiz en modifiant le nombre de manches, le nombre de questions par manche et quelles manches spéciales seront choisies. Choisir quelles équipes jouent la partie.*
 #### Exigences
-- *EF-03.1 M.Mertens peut décider du nombre de manches par partie.*
-- *EF-03.2 M.Mertens peut décider du nombre de questions par manche.*
-- *EF-03.3 M.Mertens note les équipes participantes à la partie.*
+- *EF-03.1 M. Mertens peut décider du nombre de manches par partie.*
+- *EF-03.2 M. Mertens peut décider du nombre de questions par manche.*
+- *EF-03.3 M. Mertens note les équipes participantes à la partie.*
 
 #### Critères d'acceptation
 - *EF-03.3 Une équipe ne peut pas rejoindre la même partie plusieurs fois.*
 
 #### Données impliquées
 __*La fonctionnalité F-03*__
-- *Parametré le nombre de manche (D-03).*
-- *Parametré le nombre de question par manche (D-03).*
+- *Paramétrer le nombre de manches (D-03).*
+- *Paramétrer le nombre de questions par manche (D-03).*
 - *Inscrire les équipes participantes à la partie (D-01).*
-- *Crée une partie (D-03).*
+- *Créer une partie (D-03).*
 
 
 #### Maquettes
@@ -316,15 +316,15 @@ __*La fonctionnalité F-03*__
 
 ### F-04 — Encoder les scores
 
-**M.Mertens :** **Indispensable :**
+**M. Mertens :** **Indispensable :**
 
 #### Description
-*Les scores de chaque équipe seront encodés par M.Mertens à la fin de chaque manche après la correction par les équipes elles-mêmes. M.Mertens aura le pouvoir d'afficher ou non le classement quand il le souhaite.*
+*Les scores de chaque équipe seront encodés par M. Mertens à la fin de chaque manche après la correction par les équipes elles-mêmes. M. Mertens aura le pouvoir d'afficher ou non le classement quand il le souhaite.*
 #### Exigences
-- *EF-04.1 M.Mertens encode les scores de chaque équipes à la fin de chaque manche.*
-- *EF-04.2 M.Mertens doit pouvoir modifier les scores après les avoir entré en cas d'erreurs.*
-- *EF-04.3 M.Mertens doit pouvoir afficher/cacher le classement quand il le souhaite durant la partie.*
-- *EF-04.4 A la fin de la partie, les points accumulés par les équipes sont ajouté au profil du chef d'équipe pour les sauvegarder.*
+- *EF-04.1 M. Mertens encode les scores de chaque équipe à la fin de chaque manche.*
+- *EF-04.2 M. Mertens doit pouvoir modifier les scores après les avoir entrés en cas d'erreurs.*
+- *EF-04.3 M. Mertens doit pouvoir afficher/cacher le classement quand il le souhaite durant la partie.*
+- *EF-04.4 À la fin de la partie, les points accumulés par les équipes sont ajoutés au profil du chef d'équipe pour les sauvegarder.*
 
 
 #### Critères d'acceptation
@@ -334,7 +334,7 @@ __*La fonctionnalité F-03*__
 __*La fonctionnalité F-04*__
 - *Comptabiliser les scores des équipes (D-04).*
 - *Modifier les scores en cas d'erreur lors de l'encodage (D-04).*
-- *Ajouter le score total de l'équipe au profil du chef d'équipe pour les sauvegarder (D-01).*
+- *Ajouter le score total de l'équipe au profil du chef d'équipe pour le sauvegarder (D-01).*
 - *Montrer/cacher le classement durant la partie (D-04).*
 
 
@@ -342,15 +342,15 @@ __*La fonctionnalité F-04*__
 
 ### F-05 — Consulter le classement d'une soirée
 
-**M.Mertens :** **Indispensable :**
+**M. Mertens :** **Indispensable :**
 
 #### Description
-*M.Mertens pourra consulter l'historique de ces soirées quiz. Il pourra voir quelle équipe y à participer, et combien de points ont eu ces équipes.*
+*M. Mertens pourra consulter l'historique de ses soirées quiz. Il pourra voir quelles équipes y ont participé, et combien de points ont eu ces équipes.*
 #### Exigences
 - *EF-05.1 L'historique des parties sera disponible via une interface.*
-- *EF-05.2 M.Mertens pourra effectuer ses recherches avec une date.*
-- *EF-05.3 M.Mertens pourra effectuer ses recherches avec le nom d'une équipe.*
-- *EF-05.4 M.Mertens pourra effectuer ses recherches avec le profil d'un chef d'équipe.*
+- *EF-05.2 M. Mertens pourra effectuer ses recherches avec une date.*
+- *EF-05.3 M. Mertens pourra effectuer ses recherches avec le nom d'une équipe.*
+- *EF-05.4 M. Mertens pourra effectuer ses recherches avec le profil d'un chef d'équipe.*
 
 #### Critères d'acceptation
 
@@ -369,73 +369,73 @@ __*La fonctionnalité F-05*__
 
 ### F-06 — Gérer le championnat annuel
 
-**M.Mertens :** **Indispensable :**
+**M. Mertens :** **Indispensable :**
 
 #### Description
-*M.Mertens a mit en place un championnat annuel visant à récompenser l'équipe ayant marqué le plus de points durant l'année. Le prix d'entrée au soirée quizz sert à alimenter une cagnotte afin de récompenser l'équipe championne.*
+*M. Mertens a mis en place un championnat annuel visant à récompenser l'équipe ayant marqué le plus de points durant l'année. Le prix d'entrée aux soirées quiz sert à alimenter une cagnotte afin de récompenser l'équipe championne.*
 #### Exigences
-- *EF-06.1 Lorsque qu'une soirée quizz est terminé, les points accumulés durant la soirée sont ajouté au profil du chef d'équipe.*
-- *EF-06.2 M.Mertens doit pouvoir décider quand le comptage de point par chef d'équipe aura lieu.*
-- *EF-06.3 Lorsque le championnat est fini, tout les points de tous les chefs d'équipes sont remis à zéro.*
+- *EF-06.1 Lorsqu'une soirée quiz est terminée, les points accumulés durant la soirée sont ajoutés au profil du chef d'équipe.*
+- *EF-06.2 M. Mertens doit pouvoir décider quand le comptage des points par chef d'équipe aura lieu.*
+- *EF-06.3 Lorsque le championnat est fini, tous les points de tous les chefs d'équipe sont remis à zéro.*
 
 #### Critères d'acceptation
 - *EF-06.2 La sélection du gagnant ne peut avoir lieu qu'une fois par an.*
 
 #### Données impliquées
 __*La fonctionnalité F-06*__
-- *Comparer les points de tous les chefs d'équipe. (D-01)*
+- *Comparer les points de tous les chefs d'équipe (D-01).*
 
 ### F-07 — Gérer les manches à miser
 
-**M.Mertens :** **Indispensable :**
+**M. Mertens :** **Indispensable :**
 
 #### Description
-*M.Mertens à mit en place cette manche pour ajouté du piment. Il n'y en a qu'une par soirée et elle consiste à ce que chaque équipe mise entre 1 et 5 points avant de pouvoir répondre à la question. Si elle gagne, elle gagne le nombre de points qu'elle a misés, sinon elle les perds. Cela implique qu'une équipe peut tomber en négatif.*
+*M. Mertens a mis en place cette manche pour ajouter du piment. Il n'y en a qu'une par soirée et elle consiste à ce que chaque équipe mise entre 1 et 5 points avant de pouvoir répondre à la question. Si elle gagne, elle gagne le nombre de points qu'elle a misés, sinon elle les perd. Cela implique qu'une équipe peut tomber en négatif.*
 #### Exigences
-- *EF-07.1 M.Mertens doit pouvoir lancer cette manche quand il se souhaite durant la soirée.*
+- *EF-07.1 M. Mertens doit pouvoir lancer cette manche quand il le souhaite durant la soirée.*
 - *EF-07.2 Chaque équipe mise entre 1 et 5 points.*
 - *EF-07.3 L'équipe qui répond correctement gagne sa mise.*
 - *EF-07.4 L'équipe qui ne répond pas correctement perd sa mise.*
 
 #### Critères d'acceptation
-- *EF-7.2 Une équipe ayant 2 points peut quand même miser 5 points.*
-- *EF-7.4 Si l'équipe perd plus de points que ce qu'elle avait déjà, elle sera en négatif.*
+- *EF-07.2 Une équipe ayant 2 points peut quand même miser 5 points.*
+- *EF-07.4 Si l'équipe perd plus de points que ce qu'elle avait déjà, elle sera en négatif.*
 
 #### Données impliquées
 __*La fonctionnalité F-07*__
 - *Ajouter/retirer des points aux équipes (D-02).*
 
 ### F-08 — Sauvegarder et restaurer les données
-**M.Mertens :** **Indispensable :**
+**M. Mertens :** **Indispensable :**
 
 #### Description
-*M.Mertens souhaite faire une sauvegarde quand il le souhaite et la mettre sur une clé USB. Cette sauvegarde prend en compte toute les stats des équipes, les scores, le classement, etc*
+*M. Mertens souhaite faire une sauvegarde quand il le souhaite et la mettre sur une clé USB. Cette sauvegarde prend en compte toutes les stats des équipes, les scores, le classement, etc.*
 #### Exigences
-- *EF-08.1 M.Mertens doit pouvoir faire une sauvegarde quand il le veut et autant de fois qu'il le souhaite.*
-- *EF-08.2 Les fichiers de sauvegardes sont envoyé sur la clé USB.*
+- *EF-08.1 M. Mertens doit pouvoir faire une sauvegarde quand il le veut et autant de fois qu'il le souhaite.*
+- *EF-08.2 Les fichiers de sauvegarde sont envoyés sur la clé USB.*
 
 #### Critères d'acceptation
-- *EF-8.2 Une clé USB doit être branché sur l'ordi pour faire une sauvegarde.*
+- *EF-08.2 Une clé USB doit être branchée sur l'ordi pour faire une sauvegarde.*
 
 #### Données impliquées
 __*La fonctionnalité F-08*__
-- *Faire une sauvegarde de toutes les données. (D-01, D-02, D-03, D-04, D-05)*
+- *Faire une sauvegarde de toutes les données (D-01, D-02, D-03, D-04, D-05).*
 
 ### F-09 — Annuler la dernière modification
 
-**M.Mertens :** **Souhaitable :**
+**M. Mertens :** **Souhaitable :**
 
 #### Description
-*En cas d'une erreur de manipulation, M.Mertens va pouvoir annuler la dernière modification et restaurer la version précédente.*
+*En cas d'erreur de manipulation, M. Mertens va pouvoir annuler la dernière modification et restaurer la version précédente.*
 #### Exigences
-- *EF-09.1 En cas d'erreur de manipulation, M.Mertens doit être capable d'annuler sa modification et de restaurer l'état précédent du programme.*
+- *EF-09.1 En cas d'erreur de manipulation, M. Mertens doit être capable d'annuler sa modification et de restaurer l'état précédent du programme.*
 
 #### Critères d'acceptation
 
 
 #### Données impliquées
 __*La fonctionnalité F-09*__
-- *Doit pouvoir annuler une modification (D-06)*
+- *Doit pouvoir annuler une modification (D-06).*
 
 ## 3.2. Exigences non fonctionnelles
 
@@ -453,7 +453,7 @@ Les exigences non fonctionnelles doivent être précises et vérifiables. Leur f
 *Exemples d'exigences non fonctionnelles floues :*
 
 - *ENF-xx Le système doit être rapide et fiable.*
-- *ENF-xxLe système doit tourner sur les navigateurs modernes.*
+- *ENF-xx Le système doit tourner sur les navigateurs modernes.*
 
 Les exigences non fonctionnelles doivent également pouvoir être vérifiées. Pour chacune, indiquez comment.  Par exemple : 
 
@@ -469,13 +469,13 @@ Attention : une technologie ne figure ici que si elle est **réellement imposée
 
 # 5. Budget
 
-Le développement de ce projet ce fait dans le cadre d'un projet étudiant, il n'y'a donc pas de coût à prévoir pour le gérant du bar. La charge de travail est encore à être déterminée.
+Le développement de ce projet se fait dans le cadre d'un projet étudiant, il n'y a donc pas de coût à prévoir pour le gérant du bar. La charge de travail est encore à déterminer.
 
 # 6. Livrables et planning
 
 ## 6.1. Livrables
 
-Le client M. Mertens souhaite avoir un exécutable prêt a l'emploi.
+Le client, M. Mertens, souhaite avoir un exécutable prêt à l'emploi.
 
 ## 6.2. Échéances
 
@@ -483,7 +483,7 @@ Le client récupèrera la version finale du projet courant la semaine du 7 déce
 
 ## 6.3. Retours vers le client
 
-Le client veux juste être tenu au courant de l'évolution du projet sur un rythme bimensuel.
+Le client veut juste être tenu au courant de l'évolution du projet sur un rythme bimensuel.
 
 # 7. Validation du projet
 
@@ -492,7 +492,7 @@ Sur quelles bases le client acceptera-t-il la livraison ?
 Le client nous laissant carte blanche sur l'avancement, la validation de la version finale est effectuée par M. Mertens le 8 décembre.
 Les retours de M. Mertens des réunions bimensuelles sont traités en interne et discutés avec le client lors de la prochaine réunion.
 
-**-A FAIRE- Sur quelle base : (ex : les critères d'acceptation de la section 3, ou une version plus complète définie dans un autre document annexe, ou ...) **
+**-À FAIRE- Sur quelle base : (ex : les critères d'acceptation de la section 3, ou une version plus complète définie dans un autre document annexe, ou ...)**
 
 
 # 8. Maintenance *(optionnel)*
