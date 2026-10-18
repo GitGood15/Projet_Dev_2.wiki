@@ -3,6 +3,8 @@ creation-date: 2026-10-11
 ---
 # Cahier des charges - Application de gestion d'une soirée quiz
 
+Certaines phrases de ce document ont été reformulées avec l’aide d’une intelligence artificielle afin d’améliorer leur clarté et leur formulation. Le contenu et les choix du projet restent le fruit de notre travail.
+
 # Informations sur le document
 
 - **Titre :** Application de gestion d'une soirée quiz
