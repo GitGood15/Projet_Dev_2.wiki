@@ -220,7 +220,7 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 | *F-08* | *Sauvegarder et restaurer les données*| *M. Mertens*| *Indispensable* |
 | *F-09* | *Annuler la dernière modification* | *M. Mertens*| *Souhaitable* |
 
-### F-01 — Gérer les équipes
+### F-01 — Gérer les équipes (Ilian Benzakour)
 
 **Acteur(s) :** *M. Mertens* 
 
@@ -273,7 +273,7 @@ __*La fonctionnalité F-02*__
 
 
 
-### F-03 — Organiser une soirée
+### F-03 — Organiser une soirée (Ilian Benzakour)
 
 **M. Mertens :** **Souhaitable :**
 
@@ -300,7 +300,7 @@ __*La fonctionnalité F-03*__
 #### Maquettes
 
 
-### F-04 — Encoder les scores
+### F-04 — Encoder les scores (Ilian Benzakour)
 
 **M. Mertens :** **Indispensable :**
 
@@ -329,7 +329,7 @@ __*La fonctionnalité F-04*__
 
 #### Maquettes
 
-### F-05 — Consulter le classement d'une soirée
+### F-05 — Consulter le classement d'une soirée (Ilian Benzakour)
 
 **M. Mertens :** **Indispensable :**
 
@@ -404,7 +404,7 @@ __*La fonctionnalité F-06*__
 __*La fonctionnalité F-07*__
 - *Ajouter ou retirer les points liés à une mise (D-04).*
 
-### F-08 — Sauvegarder et restaurer les données
+### F-08 — Sauvegarder et restaurer les données (Ilian Benzakour)
 **M. Mertens :** **Indispensable :**
 
 #### Description
@@ -421,10 +421,10 @@ __*La fonctionnalité F-07*__
 
 
 #### Données impliquées
-__*La fonctionnalité F-08*__
+__*La fonctionnalité F-08*__ 
 - *Faire une sauvegarde de toutes les données (D-01, D-02, D-03, D-04, D-05).*
 
-### F-09 — Annuler la dernière modification
+### F-09 — Annuler la dernière modification (Ilian Benzakour)
 
 **M. Mertens :** **Souhaitable :**
 
