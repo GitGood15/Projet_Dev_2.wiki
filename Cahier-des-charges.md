@@ -439,27 +439,16 @@ __*La fonctionnalité F-09*__
 
 ## 3.2. Exigences non fonctionnelles
 
-Les exigences non fonctionnelles précisent la manière dont le système doit fonctionner, en termes de critères de qualité et de performances, indépendamment des fonctionnalités métier. Aspects couverts : sécurité, performance, disponibilité, maintenabilité, ergonomie, accessibilité, compatibilité...
-
-Les exigences non fonctionnelles doivent être précises et vérifiables. Leur formulation doit être non ambiguë et mesurable.
-
-*Exemples d'exigences non fonctionnelles claires :*
-
-- *ENF-xx Le système doit avoir un SLA de 99 % (être disponible 99 % du temps).*
-- *ENF-xx Toutes les fonctionnalités du MVP doivent être utilisables avec un lecteur d'écran (utilisateurs non-voyants).*
-- *ENF-xx La page d'accueil doit être chargée en moins d'une seconde pour 99 % des requêtes.*
-- *ENF-xx Le système doit tourner sur une machine disposant de 2 Go de mémoire vive.*
-
-*Exemples d'exigences non fonctionnelles floues :*
-
-- *ENF-xx Le système doit être rapide et fiable.*
-- *ENF-xx Le système doit tourner sur les navigateurs modernes.*
-
-Les exigences non fonctionnelles doivent également pouvoir être vérifiées. Pour chacune, indiquez comment.  Par exemple : 
-
 | ID | Exigence | Vérification |
 | --- | --- | --- |
-| *ENF-03* | *Page d'accueil chargée en moins d'une seconde* | *Mesure du temps de chargement sur 100 requêtes, avec la connexion du client* |
+| ENF-01 | **Fonctionnement hors ligne :** l’application fonctionne sans connexion Internet et permet d’utiliser ses fonctionnalités principales pendant une soirée quiz. | Déconnecter l’ordinateur d’Internet et tester la gestion des équipes, l’encodage des scores et la consultation du classement. |
+| ENF-02 | **Installation locale :** l’application est installée et utilisable sur l’ordinateur du café, sans dépendre d’un serveur distant. | Installer et lancer l’application sur l’ordinateur prévu pour les soirées quiz, sans connexion Internet. |
+| ENF-03 | **Sauvegarde automatique :** les modifications apportées aux données sont enregistrées automatiquement afin de limiter les pertes en cas de fermeture de l’application. | Modifier un score, fermer puis relancer l’application et vérifier que la modification est conservée. |
+| ENF-04 | **Sauvegarde externe :** l’utilisateur peut sauvegarder les données sur une clé USB et reçoit un rappel à la fin de chaque soirée quiz. | Réaliser une sauvegarde sur une clé USB et vérifier que le rappel apparaît à la fin d’une soirée. |
+| ENF-05 | **Fiabilité des calculs :** les calculs des scores et des classements sont corrects, y compris lors de la manche à miser lorsque le score d’une équipe devient négatif. | Tester plusieurs situations avec des réponses correctes et incorrectes, différentes mises et des scores positifs ou négatifs, puis comparer les résultats obtenus aux résultats attendus. |
+| ENF-06 | **Facilité d’utilisation :** l’interface permet à M. Mertens de gérer une soirée quiz, d’encoder les scores et de consulter le classement sans devoir effectuer des manipulations complexes. | Faire réaliser ces opérations à M. Mertens lors de la recette du MVP et vérifier qu’il peut les accomplir sans aide. |
+| ENF-07 | **Compatibilité avec PowerPoint :** l’application peut être utilisée en parallèle de PowerPoint, qui reste nécessaire pour projeter les questions, les images et les contenus audio. | Lancer l’application et un fichier PowerPoint sur l’ordinateur du café, puis vérifier que les deux peuvent être utilisés pendant une soirée quiz. |
+| ENF-08 | **Intégrité des données :** les informations relatives aux équipes, aux questions, aux scores et au championnat restent cohérentes après une modification, une sauvegarde ou une restauration. | Effectuer des modifications, sauvegarder les données, les restaurer et vérifier que les informations conservées sont cohérentes et complètes. |
 
 # 4. Contraintes
 
