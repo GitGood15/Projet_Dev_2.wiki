@@ -112,7 +112,7 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 - *RM-10 : Lors de la manche à miser, chaque équipe mise entre 1 et 5 points par question. Une bonne réponse rapporte le montant misé et une mauvaise réponse le fait perdre.*
 - *RM-11 : Le nombre d'équipes participantes est généralement compris entre 10 et 16. Des équipes peuvent être ajoutées en cours de soirée.*
 - *RM-12 : Le classement du championnat annuel est calculé à partir des dix meilleurs résultats de chaque équipe.*
-- *RM-13 : Le classement d’une soirée attribue des points de championnat selon la position obtenue. Le premier reçoit 20 points et le dernier au minimum 5 points. Les règles exactes de répartition selon le nombre d’équipes restent à préciser.*
+- *RM-13 : Le classement d’une soirée attribue des points de championnat selon la position obtenue. Le premier reçoit 20 points, puis les points diminuent de 2 en 2 jusqu’à atteindre un minimum de 5 points pour la dernière place. La répartition exacte lorsque le nombre d’équipes varie reste à confirmer avec le client.*
 - *RM-14 : Les données doivent être enregistrées automatiquement pendant l’utilisation. Une sauvegarde manuelle sur clé USB doit également être possible, avec un rappel à la fin de chaque soirée.*
 - *RM-15 : L’utilisateur doit pouvoir annuler sa dernière modification en cas d’erreur d’encodage.*
 
@@ -301,7 +301,9 @@ __*La fonctionnalité F-02*__
 - *EF-03.3 M. Mertens note les équipes participantes à la partie.*
 
 #### Critères d'acceptation
-- *EF-03.3 Une équipe ne peut pas rejoindre la même partie plusieurs fois.*
+- *EF-03.1 : Vérifier que M. Mertens peut définir le nombre de manches d’une soirée.*
+- *EF-03.2 : Vérifier que M. Mertens peut définir le nombre de questions par manche.*
+- *EF-03.3 : Vérifier qu’une équipe ne peut pas être inscrite deux fois à la même soirée.*
 
 #### Données impliquées
 __*La fonctionnalité F-03*__
@@ -328,7 +330,10 @@ __*La fonctionnalité F-03*__
 
 
 #### Critères d'acceptation
-
+- *EF-04.1 : Vérifier que les scores encodés sont enregistrés pour la bonne équipe et la bonne manche.*
+- *EF-04.2 : Vérifier qu’une modification de score entraîne la mise à jour du classement.*
+- *EF-04.3 : Vérifier que M. Mertens peut afficher et masquer le classement pendant la soirée.*
+- *EF-04.4 : Vérifier que le résultat de la soirée est enregistré dans l’historique de l’équipe concernée.*
 
 #### Données impliquées
 __*La fonctionnalité F-04*__
@@ -353,7 +358,10 @@ __*La fonctionnalité F-04*__
 - *EF-05.4 M. Mertens pourra effectuer ses recherches avec le profil d'un chef d'équipe.*
 
 #### Critères d'acceptation
-
+- *EF-05.1 : Vérifier que M. Mertens peut consulter l’historique des soirées.*
+- *EF-05.2 : Vérifier qu’une recherche par date affiche les soirées correspondantes.*
+- *EF-05.3 : Vérifier qu’une recherche par nom d’équipe affiche les résultats correspondants.*
+- *EF-05.4 : Vérifier qu’une recherche par profil de capitaine affiche l’historique associé.*
 
 #### Données impliquées
 __*La fonctionnalité F-05*__
@@ -372,18 +380,25 @@ __*La fonctionnalité F-05*__
 **M. Mertens :** **Indispensable :**
 
 #### Description
-*M. Mertens a mis en place un championnat annuel visant à récompenser l'équipe ayant marqué le plus de points durant l'année. Le prix d'entrée aux soirées quiz sert à alimenter une cagnotte afin de récompenser l'équipe championne.*
+*M. Mertens souhaite organiser un championnat annuel afin de récompenser l’équipe ayant obtenu les meilleurs résultats au cours de l’année. Le classement annuel est calculé à partir des dix meilleurs résultats de chaque équipe. Les points de championnat attribués à chaque soirée dépendent de la position finale obtenue. Le gagnant du championnat est déterminé à la fin de l’année.*
 #### Exigences
-- *EF-06.1 Lorsqu'une soirée quiz est terminée, les points accumulés durant la soirée sont ajoutés au profil du chef d'équipe.*
-- *EF-06.2 M. Mertens doit pouvoir décider quand le comptage des points par chef d'équipe aura lieu.*
-- *EF-06.3 Lorsque le championnat est fini, tous les points de tous les chefs d'équipe sont remis à zéro.*
+- *EF-06.1 À la fin d’une soirée quiz, le système enregistre le résultat de chaque équipe.*
+- *EF-06.2 Le système attribue les points de championnat selon le classement final de la soirée.*
+- *EF-06.3 Le système calcule le classement annuel en retenant les dix meilleurs résultats de chaque équipe.*
+- *EF-06.4 M. Mertens peut consulter le classement du championnat annuel.*
+- *EF-06.5 À la fin du championnat, le système permet de déterminer l’équipe gagnante et de remettre à zéro les points du championnat après validation.*
 
 #### Critères d'acceptation
-- *EF-06.2 La sélection du gagnant ne peut avoir lieu qu'une fois par an.*
+- *EF-06.2 : Vérifier que les points de championnat attribués correspondent à la position obtenue lors de la soirée.*
+- *EF-06.3 : Vérifier que seuls les dix meilleurs résultats sont retenus dans le calcul du classement annuel.*
+- *EF-06.4 : Vérifier que M. Mertens peut consulter les équipes classées selon leurs points de championnat.*
+- *EF-06.5 : Vérifier que le gagnant peut être déterminé une seule fois par année et que la remise à zéro intervient après validation.*
 
 #### Données impliquées
 __*La fonctionnalité F-06*__
-- *Comparer les points de tous les chefs d'équipe (D-01).*
+- *Résultats des soirées (D-03).*
+- *Scores des équipes (D-04).*
+- *Résultats et points du championnat annuel (D-05).*
 
 ### F-07 — Gérer les manches à miser
 
@@ -403,7 +418,7 @@ __*La fonctionnalité F-06*__
 
 #### Données impliquées
 __*La fonctionnalité F-07*__
-- *Ajouter/retirer des points aux équipes (D-02).*
+- *Ajouter ou retirer les points liés à une mise (D-04).*
 
 ### F-08 — Sauvegarder et restaurer les données
 **M. Mertens :** **Indispensable :**
@@ -411,11 +426,15 @@ __*La fonctionnalité F-07*__
 #### Description
 *M. Mertens souhaite faire une sauvegarde quand il le souhaite et la mettre sur une clé USB. Cette sauvegarde prend en compte toutes les stats des équipes, les scores, le classement, etc.*
 #### Exigences
-- *EF-08.1 M. Mertens doit pouvoir faire une sauvegarde quand il le veut et autant de fois qu'il le souhaite.*
-- *EF-08.2 Les fichiers de sauvegarde sont envoyés sur la clé USB.*
+- *EF-08.1 M. Mertens doit pouvoir effectuer une sauvegarde de toutes les données de l’application quand il le souhaite et autant de fois qu’il le souhaite.*
+- *EF-08.2 Le système doit enregistrer la sauvegarde sur une clé USB connectée à l’ordinateur.*
+- *EF-08.3 M. Mertens doit pouvoir restaurer les données de l’application à partir d’une sauvegarde existante.*
 
 #### Critères d'acceptation
-- *EF-08.2 Une clé USB doit être branchée sur l'ordi pour faire une sauvegarde.*
+- *EF-08.1 : Vérifier qu’une sauvegarde peut être effectuée à la demande de M. Mertens.*
+- *EF-08.2 : Vérifier qu’une sauvegarde est créée sur la clé USB et qu’un message indique si la clé USB n’est pas connectée.*
+- *EF-08.3 : Restaurer une sauvegarde et vérifier que les équipes, questions, soirées, scores et résultats du championnat sont récupérés.*
+
 
 #### Données impliquées
 __*La fonctionnalité F-08*__
@@ -435,7 +454,7 @@ __*La fonctionnalité F-08*__
 
 #### Données impliquées
 __*La fonctionnalité F-09*__
-- *Doit pouvoir annuler une modification (D-06).*
+- *État précédent des données de l’application, conservé temporairement afin de permettre l’annulation de la dernière modification.*
 
 ## 3.2. Exigences non fonctionnelles
 
@@ -446,15 +465,16 @@ __*La fonctionnalité F-09*__
 | ENF-03 | **Sauvegarde automatique :** les modifications apportées aux données sont enregistrées automatiquement afin de limiter les pertes en cas de fermeture de l’application. | Modifier un score, fermer puis relancer l’application et vérifier que la modification est conservée. |
 | ENF-04 | **Sauvegarde externe :** l’utilisateur peut sauvegarder les données sur une clé USB et reçoit un rappel à la fin de chaque soirée quiz. | Réaliser une sauvegarde sur une clé USB et vérifier que le rappel apparaît à la fin d’une soirée. |
 | ENF-05 | **Fiabilité des calculs :** les calculs des scores et des classements sont corrects, y compris lors de la manche à miser lorsque le score d’une équipe devient négatif. | Tester plusieurs situations avec des réponses correctes et incorrectes, différentes mises et des scores positifs ou négatifs, puis comparer les résultats obtenus aux résultats attendus. |
-| ENF-06 | **Facilité d’utilisation :** l’interface permet à M. Mertens de gérer une soirée quiz, d’encoder les scores et de consulter le classement sans devoir effectuer des manipulations complexes. | Faire réaliser ces opérations à M. Mertens lors de la recette du MVP et vérifier qu’il peut les accomplir sans aide. |
+| ENF-06 | **Facilité d’utilisation :** M. Mertens doit pouvoir encoder les scores d’une manche et consulter le classement sans assistance après une courte présentation de l’application. | Faire réaliser ces opérations à M. Mertens lors de la recette du MVP et vérifier qu’il peut les terminer sans aide. |
 | ENF-07 | **Compatibilité avec PowerPoint :** l’application peut être utilisée en parallèle de PowerPoint, qui reste nécessaire pour projeter les questions, les images et les contenus audio. | Lancer l’application et un fichier PowerPoint sur l’ordinateur du café, puis vérifier que les deux peuvent être utilisés pendant une soirée quiz. |
 | ENF-08 | **Intégrité des données :** les informations relatives aux équipes, aux questions, aux scores et au championnat restent cohérentes après une modification, une sauvegarde ou une restauration. | Effectuer des modifications, sauvegarder les données, les restaurer et vérifier que les informations conservées sont cohérentes et complètes. |
 
 # 4. Contraintes
 
-Indiquez ici les éléments qui sont imposés dans le projet : des contraintes internes ou externes qui limitent ou imposent des choix techniques (ex : choix d'un langage de programmation, intégration à une base de données existante), ou qui auront un impact sur le déroulement du projet (ex : délai, contraintes de confidentialité, ...). Les contraintes peuvent également être réglementaires ou législatives (ex : RGPD, documentation aux normes ISO en vigueur, ...).
-
-Attention : une technologie ne figure ici que si elle est **réellement imposée** par le client ou par l'environnement. Sinon, c'est un choix de conception, qui n'a pas sa place dans le cahier des charges.
+Le projet doit respecter les contraintes suivantes :
+* L’application doit fonctionner localement sur l’ordinateur du café, sans dépendre d’une connexion Internet.
+* PowerPoint doit rester utilisable pour projeter les questions, les images et diffuser la musique.
+* Les données doivent pouvoir être sauvegardées sur une clé USB.
 
 # 5. Budget
 
@@ -476,12 +496,10 @@ Le client veut juste être tenu au courant de l'évolution du projet sur un ryth
 
 # 7. Validation du projet
 
-Sur quelles bases le client acceptera-t-il la livraison ?
-
 Le client nous laissant carte blanche sur l'avancement, la validation de la version finale est effectuée par M. Mertens le 8 décembre.
 Les retours de M. Mertens des réunions bimensuelles sont traités en interne et discutés avec le client lors de la prochaine réunion.
 
-**-À FAIRE- Sur quelle base : (ex : les critères d'acceptation de la section 3, ou une version plus complète définie dans un autre document annexe, ou ...)**
+Les principaux éléments vérifiés seront la gestion des équipes et des questions, l’encodage des scores, le calcul des classements, la gestion du championnat annuel, la sauvegarde des données et le fonctionnement hors ligne de l’application.
 
 
 # 8. Maintenance *(optionnel)*
@@ -490,13 +508,29 @@ Aucune maintenance prévue étant donné la nature du projet.
 
 # 9. Questions ouvertes
 
-Les points qui ne sont pas encore tranchés et qui doivent être clarifiés avec le client. Pour chaque question : à qui la poser, et quelles parties du document seront impactées par la réponse.
-
-Mieux vaut une question ouverte clairement identifiée qu'une supposition présentée comme une exigence.
+| *ID* | *Question* | *À poser à* | *Éléments impactés* | *Statut* |
+| --- | --- | --- | --- | --- |
+| Q-01 | Le championnat annuel est-il calculé sur les 10 meilleurs résultats de chaque équipe ou sur l’ensemble des résultats de l’année ?                                  | M. Mertens | RM-12, D-05, F-06              | Ouverte |
+| Q-02 | Quel est le barème exact des points attribués selon le classement d’une soirée, en fonction du nombre d’équipes participantes ?                                    | M. Mertens | RM-13, D-05, F-06              | Ouverte |
+| Q-03 | Comment conserver l’historique et les points lorsqu’une équipe change de nom ou de capitaine ?                                                                     | M. Mertens | RM-03, RM-04, D-01, F-01, F-06 | Ouverte |
+| Q-04 | Quels formats de fichiers doivent être pris en charge pour les questions : PowerPoint, Excel ou les deux ?                                                         | M. Mertens | D-02, F-02, F-03               | Ouverte |
+| Q-05 | Faut-il permettre de restaurer une sauvegarde depuis une clé USB, ou uniquement de sauvegarder les données sur celle-ci ?                                          | M. Mertens | D-06, F-08, ENF-04, ENF-08     | Ouverte |
+| Q-06 | Lorsqu’une équipe rejoint le quiz en cours de soirée, comment son score et son classement final sont-ils calculés si elle n’a pas participé à toutes les manches ? | M. Mertens | RM-11, D-03, D-04, F-03, F-04  | Ouverte |
 
 # 10. Glossaire
 
-Les termes métier et les abréviations utilisés dans le document, avec leur définition.
+| *Terme* | *Définition* |
+| --- | --- |
+| Quiz | Soirée de questions-réponses organisée au Comptoir des Curieux. |
+| Manche | Partie du quiz composée d’un ensemble de questions. Une soirée comporte généralement six manches de huit questions. |
+| Équipe | Groupe de participants qui répond ensemble aux questions et dont les résultats sont enregistrés pour chaque soirée. |
+| Capitaine | Personne représentant une équipe et permettant de retrouver son historique et ses résultats. |
+| Manche de pari | Manche spéciale durant laquelle une équipe mise entre 1 et 5 points sur une réponse. Elle gagne sa mise si sa réponse est correcte et la perd dans le cas contraire. |
+| Difficulté | Niveau attribué à une question, compris entre 1 et 3. |
+| Classement de la soirée | Classement des équipes établi selon le total de points obtenu pendant une soirée. |
+| Championnat annuel | Classement général établi à partir des résultats des soirées organisées au cours de l’année, selon les règles définies par le client. |
+| Sauvegarde | Copie des données de l’application permettant de conserver les informations et de les protéger contre une perte de données. |
+| Annulation d’une modification | Fonction permettant de revenir sur la dernière modification effectuée dans l’application. |
 
 # Annexes
 
