@@ -250,7 +250,7 @@ __*La fonctionnalité F-01*__
 - *Changer le nom de l'équipe (D-01).*
 
 
-### F-02 — Gérer et importer les questions
+### F-02 — Gérer et importer les questions (Ismail Mehane)
 
 **M. Mertens :** **Indispensable :**
 
