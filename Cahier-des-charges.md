@@ -384,7 +384,7 @@ __*La fonctionnalité F-06*__
 - *Scores des équipes (D-04).*
 - *Résultats et points du championnat annuel (D-05).*
 
-### F-07 — Gérer les manches à miser
+### F-07 — Gérer les manches à miser (Gildas Kockerols)
 
 **M. Mertens :** **Indispensable :**
 
