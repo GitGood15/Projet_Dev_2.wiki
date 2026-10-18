@@ -359,7 +359,7 @@ __*La fonctionnalité F-05*__
 #### Maquettes
 
 
-### F-06 — Gérer le championnat annuel
+### F-06 — Gérer le championnat annuel (Chiappelloni Florent)
 
 **M. Mertens :** **Indispensable :**
 
