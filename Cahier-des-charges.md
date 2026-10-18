@@ -15,8 +15,6 @@ creation-date: 2026-10-11
 
 ## Conventions d'identification
 
-Chaque élément du cahier des charges reçoit un identifiant unique. Ces identifiants permettent d'y faire référence partout : dans le document lui-même, dans les diagrammes UML, les tests, les issues GitHub et lors de la recette.
-
 | Élément | Format | Exemple |
 | --- | --- | --- |
 | Règle métier | RM-xx | RM-01 |
@@ -208,12 +206,7 @@ Le café utilise actuellement PowerPoint pour préparer et projeter les question
 
 # 3. Exigences
 
-Une exigence est une condition **précise et vérifiable** que le système doit satisfaire. Elle répond soit à un besoin fonctionnel (ce que le système fait), soit à un autre impératif (la manière dont il fonctionne : performances, fiabilité, ...).
-
-
 ## 3.1. Exigences fonctionnelles
-
-
 
 | ID     | Fonctionnalité            | Acteur(s) | Priorité        |
 | ------ | ------------------------- | --------- | --------------- |
@@ -226,15 +219,6 @@ Une exigence est une condition **précise et vérifiable** que le système doit 
 | *F-07* | *Gérer les manches à miser*| *M. Mertens*| *Indispensable* |
 | *F-08* | *Sauvegarder et restaurer les données*| *M. Mertens*| *Indispensable* |
 | *F-09* | *Annuler la dernière modification* | *M. Mertens*| *Souhaitable* |
-
-
-
-### Minimum Viable Product
-
-Le Minimum Viable Product est la première itération du projet : elle doit contenir le minimum de fonctionnalités possibles permettant d'offrir une plus-value au client.  
-Ce MVP doit permettre une première démo rapide au client et/ou aux utilisateurs afin de tester si le projet part dans la bonne direction.  Il s'agit en quelque sorte d'un prototype.  
-
-Pour définir le MVP : Listez la ou les fonctionnalités (ID et descriptif court) qui vous paraissent les plus prioritaires en termes de "business value", tout en constituant un produit cohérent bien que minimal.  Justifiez ce choix.  
 
 ### F-01 — Gérer les équipes
 
