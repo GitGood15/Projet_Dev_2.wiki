@@ -470,7 +470,9 @@ Le développement de ce projet se fait dans le cadre d'un projet étudiant, il n
 
 ## 6.1. Livrables
 
-Le client, M. Mertens, souhaite avoir un exécutable prêt à l'emploi.
+Le MVP est un programme en ligne de commandes destiné aux participants qui permet d'indiquer leurs équipe(F-01), une clé donnée par le gérant permettrait a tout le monde d'avoir le même questionnaire (F-03), répondre a une série de questions(F-02) et afficher les points (F-04), le gérant n'aurais plus qu'a comparer les points pour designer le gagnant
+
+En fin de compte le client, M. Mertens, souhaite avoir un exécutable prêt à l'emploi .
 
 ## 6.2. Échéances
 
