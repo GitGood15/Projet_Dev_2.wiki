@@ -26,3 +26,23 @@ Scénario nominal | 1. M. Mertens demande l'ajout d'une question au programme. |
 Alternative 1a | Une partie est en cours : le système refuse l'ajout et affiche un message demandant d'attendre la fin de la partie. | EF-02.1
 Alternative 4a | Les informations saisies sont incorrectes : le système affiche un message d'erreur et demande de les corriger. | EF-02.1
 Postcondition | La question, sa réponse et son niveau de difficulté sont enregistrés dans la banque de questions. | D-02
+
+
+# Fiche F-03 : Organiser une soirée (Ilian Benzakour)
+
+| Rubrique | F-03 — Organiser une soirée | Réf. CdC |
+| -------- | ------- | ------- |
+| **Acteur** | M. Mertens | F-03 |
+| **Précondition** | Les équipes participantes sont enregistrées dans l'application et disposent d'un nom et d'un capitaine. | RM-03 |
+| **Scénario nominal** | 1. M. Mertens ouvre la fonctionnalité « Organiser une soirée ». | F-03 |
+|  | 2. Le système affiche le formulaire de création d'une soirée quiz. | F-03 |
+|  | 3. M. Mertens définit le nombre de manches de la partie. | EF-03.1 |
+|  | 4. M. Mertens définit le nombre de questions par manche. | EF-03.2 |
+|  | 5. M. Mertens sélectionne les éventuelles manches spéciales. | F-03 |
+|  | 6. M. Mertens sélectionne les équipes participantes à la partie. | EF-03.3, RM-03 |
+|  | 7. Le système vérifie que les paramètres sont valides et qu'aucune équipe n'est inscrite deux fois à la même soirée. | EF-03.1, EF-03.2, EF-03.3 |
+|  | 8. Le système crée la partie et enregistre les équipes participantes. | EF-03.3, RM-14 |
+|  | 9. Le système confirme la création de la soirée à M. Mertens. | F-03 |
+| **Alternative 7a** | Paramètres invalides : le système détecte des paramètres incorrects et affiche un message d'erreur à M. Mertens. Celui-ci corrige les informations et valide à nouveau. | EF-03.1, EF-03.2 |
+| **Alternative 7b** | Équipe déjà inscrite : le système détecte qu'une équipe est déjà inscrite à la même soirée et affiche un message d'erreur à M. Mertens. Celui-ci doit modifier sa sélection avant de valider à nouveau. | EF-03.3 |
+| **Postcondition** | La partie est créée et ses paramètres ainsi que les équipes participantes sont enregistrés dans la base de données. | EF-03.1, EF-03.2, EF-03.3, RM-14 |
