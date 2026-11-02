@@ -12,3 +12,5 @@
 | **Postcondition** | Le classement du championnat annuel est recalculé et sauvegardé dans le profil des capitaines. | D-05 |
 
 # Fiche F-02 : Gérer et importer les questions (Auteur : Ismail Mehane)
+
+| Rubrique | F-02 Gérer et importer les questions | Réf. CdC |
