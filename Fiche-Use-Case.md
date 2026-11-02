@@ -15,3 +15,14 @@
 
 | Rubrique | F-02 Gérer et importer les questions | Réf. CdC |
 | -------- | ------- | ------- |
+Acteur | M. Mertens | F-02
+Précondition | Aucune partie n'est en cours. | EF-02.1
+Scénario nominal | 1. M. Mertens demande l'ajout d'une question au programme. | EF-02.1
+  | 2. Le système affiche un formulaire permettant d'encoder une nouvelle question. | EF-02.1
+  | 3. M. Mertens encode la question, sa réponse et son niveau de difficulté (de 1 à 3). | EF-02.1
+  | 4. Le système vérifie la validité des informations saisies. | EF-02.1
+  | 5. Le système enregistre la question dans la banque de questions. | D-02
+  | 6. Le système confirme l'ajout de la question. | EF-02.1
+Alternative 1a | Une partie est en cours : le système refuse l'ajout et affiche un message demandant d'attendre la fin de la partie. | EF-02.1
+Alternative 4a | Les informations saisies sont incorrectes : le système affiche un message d'erreur et demande de les corriger. | EF-02.1
+Postcondition | La question, sa réponse et son niveau de difficulté sont enregistrés dans la banque de questions. | D-02
