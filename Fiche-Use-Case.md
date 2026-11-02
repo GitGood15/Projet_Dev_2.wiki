@@ -46,3 +46,18 @@ Postcondition | La question, sa réponse et son niveau de difficulté sont enreg
 | **Alternative 7a** | Paramètres invalides : le système détecte des paramètres incorrects et affiche un message d'erreur à M. Mertens. Celui-ci corrige les informations et valide à nouveau. | EF-03.1, EF-03.2 |
 | **Alternative 7b** | Équipe déjà inscrite : le système détecte qu'une équipe est déjà inscrite à la même soirée et affiche un message d'erreur à M. Mertens. Celui-ci doit modifier sa sélection avant de valider à nouveau. | EF-03.3 |
 | **Postcondition** | La partie est créée et ses paramètres ainsi que les équipes participantes sont enregistrés dans la base de données. | EF-03.1, EF-03.2, EF-03.3, RM-14 |
+
+# Fiche F-07 : Gérer les manches à miser (Auteur : Gildas Kockerols)
+
+| Rubrique | F-07 Gérer les manches à miser | Réf. CdC |
+| -------- | ------- | ------- |
+| **Acteur** | M. Mertens | F-07 |
+| **Précondition** | La soirée est en cours et M. Mertens lance la manche spéciale à miser. | EF-07.1, RM-10 |
+| **Scénario nominal** | 1. M. Mertens sélectionne une équipe et saisit sa mise pour la question (valeur entre 1 et 5 points). | EF-07.2, RM-10 |
+|  | 2. Il indique si la réponse donnée par l'équipe est correcte ou incorrecte. | RM-06 |
+|  | 3. En cas de bonne réponse, le système ajoute le montant de la mise au score de la manche. | EF-07.3 |
+|  | 4. En cas de mauvaise réponse, le système retranche le montant de la mise du score de l'équipe. | EF-07.4 |
+|  | 5. Le système enregistre le nouveau solde et met à jour le classement. | D-04 |
+| **Alternative 1a** | Mise supérieure au capital de points : L'équipe possède 2 points et mise 5 points. Le système accepte la mise sans restriction. | EF-07.2 |
+| **Alternative 4a** | Basculement en score négatif : L'équipe échoue sur sa mise et la déduction rend son total inférieur à zéro. Le système autorise le résultat négatif et l'affiche au classement. | EF-07.4 |
+| **Postcondition** | Les points de la manche à miser sont comptabilisés dans le total de la soirée pour chaque équipe participante. | D-04, ENF-05 |
