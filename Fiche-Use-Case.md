@@ -11,3 +11,4 @@
 | **Alternative 4a** | Fin de saison / Clôture du championnat : M. Mertens demande la désignation du vainqueur. Le système affiche le capitaine en tête du classement annuel puis demande confirmation avant de remettre les points de championnat à zéro. | EF-06.5 |
 | **Postcondition** | Le classement du championnat annuel est recalculé et sauvegardé dans le profil des capitaines. | D-05 |
 
+# Fiche F-02 : Gérer et importer les questions (Auteur : Ismail Mehane)
