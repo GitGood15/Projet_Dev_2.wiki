@@ -29,7 +29,8 @@ sequenceDiagram
 - **Application de la règle métier RM-12 :** Le message calculer_points_top10() est envoyé à la classe Capitaine, car c'est elle qui possède l'historique des scores. Il est donc logique que ce soit cette classe qui s'occupe de calculer le total en prenant uniquement les 10 meilleurs résultats de chaque capitaine. Cela permet de respecter la règle métier RM-12.
 
 
-# Diagrame 02 :  F‐02 — Gérer et importer les questions (Auteur : Ismail Mehane)
+# Diagramme 02 :  F‐02 — Gérer et importer les questions 
+(Auteur : Ismail Mehane)
 
 <img width="1378" height="855" alt="image" src="https://github.com/user-attachments/assets/494d06c5-f0b8-42bc-89c4-53625b3db052" />
 
