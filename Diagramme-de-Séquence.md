@@ -1,3 +1,4 @@
+_L’intelligence artificielle a été utilisée comme outil d’assistance pour contribuer à la structuration des diagrammes ainsi qu’à la reformulation de certaines phrases, dans le but d’améliorer la clarté et la cohérence du document._
 # Diagramme 1 : F-06 Calcul du classement du championnat (Auteur : Florent Chiappelloni)
 ```mermaid
 sequenceDiagram
