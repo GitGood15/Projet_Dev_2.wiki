@@ -14,3 +14,4 @@
 # Fiche F-02 : Gérer et importer les questions (Auteur : Ismail Mehane)
 
 | Rubrique | F-02 Gérer et importer les questions | Réf. CdC |
+| -------- | ------- | ------- |
