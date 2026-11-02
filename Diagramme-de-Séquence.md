@@ -33,6 +33,6 @@ sequenceDiagram
 
 <img width="1378" height="855" alt="image" src="https://github.com/user-attachments/assets/494d06c5-f0b8-42bc-89c4-53625b3db052" />
 
-- ** Ce diagramme représente l'ajout des questions par M.mertens dans la base de données des questions.Le programme vérifie d'abord que aucune partie ne se joue car si une partie est active l'ajoute d'une question est impossible et l'ajout sera refusé(on peut encoder la difficulté de 1 à 3).
+- **Ce diagramme représente l'ajout des questions par M.mertens dans la base de données des questions.Le programme vérifie d'abord que aucune partie ne se joue car si une partie est active l'ajoute d'une question est impossible et l'ajout sera refusé(on peut encoder la difficulté de 1 à 3).
 
 
