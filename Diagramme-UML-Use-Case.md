@@ -1,3 +1,4 @@
+L’intelligence artificielle a été utilisée comme outil d’assistance pour contribuer à la reformulation de certaines phrases, dans le but d’améliorer la clarté et la cohérence du document.
 ```mermaid
 flowchart LR
     subgraph App ["Application de gestion d'une soirée quiz"]
