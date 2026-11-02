@@ -1,0 +1,29 @@
+# Diagramme 1 : F-06 Calcul du classement du championnat (Auteur : Florent Chiappelloni)
+```mermaid
+sequenceDiagram
+    actor M as M. Mertens
+    participant UI as ui : Interface
+    participant C as champ : ChampionnatAnnuel
+    participant CAP as cap : Capitaine
+
+    M->>UI: consulter_championnat_annuel()
+    activate UI
+    UI->>C: calculer_classement_annuel()
+    activate C
+
+    loop Pour chaque Capitaine du championnat
+        C->>CAP: calculer_points_top10() (RM-12, EF-06.3)
+        activate CAP
+        CAP-->>C: total_10_meilleurs_points
+        deactivate CAP
+    end
+
+    C->>C: trier_capitaines_par_points()
+    C-->>UI: liste_capitaines_classee
+    deactivate C
+    UI-->>M: affichage_classement_annuel
+    deactivate UI
+```
+- **Fragment loop :** Nous avons utilisé un fragment loop pour montrer que le programme répète la même opération pour chaque capitaine enregistré afin de récupérer ses résultats.
+
+- **Application de la règle métier RM-12 :** Le message calculer_points_top10() est envoyé à la classe Capitaine, car c'est elle qui possède l'historique des scores. Il est donc logique que ce soit cette classe qui s'occupe de calculer le total en prenant uniquement les 10 meilleurs résultats de chaque capitaine. Cela permet de respecter la règle métier RM-12.
