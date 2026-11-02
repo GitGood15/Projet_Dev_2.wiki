@@ -44,3 +44,36 @@ sequenceDiagram
 
 
 -Ce diagramme représente la création d'une partie par M.Mertens. Il peut ajuster le nombre de manches, de questions et de manches spéciales. Le programme vérifie si une équipe existe déjà en base de données ou s'il faut en créer une. Le programme fini par créer le partie
+
+# Diagramme 4 : F-07 Traitement d'une manche à miser (Auteur : Gildas Kockerols)
+```mermaid
+sequenceDiagram
+    actor M as M. Mertens
+    participant UI as ui : Interface
+    participant MANCHE as m : Manche
+    participant SC as sc : Score
+
+    M->>UI: enregistrer_mise(equipe, valeur_mise, est_correcte)
+    activate UI
+    UI->>MANCHE: enregistrer_score(equipe, 0, valeur_mise, est_correcte)
+    activate MANCHE
+    MANCHE->>SC: calculer_score_miser(est_correcte, valeur_mise)
+    activate SC
+
+    alt est_correcte == true (EF-07.3)
+        SC->>SC: ajouter_points(valeur_mise)
+    else est_correcte == false (EF-07.4)
+        SC->>SC: retrancher_points(valeur_mise)
+        Note over SC: Le solde peut devenir négatif (EF-07.4)
+    end
+
+    SC-->>MANCHE: score_manche_calcule
+    deactivate SC
+    MANCHE-->>UI: confirmation_mise_enregistree
+    deactivate MANCHE
+    UI-->>M: affichage_score_mis_a_jour
+    deactivate UI
+```
+- **Gestion des différents cas :** Le fragment alt permet de montrer les deux situations possibles : lorsque le joueur gagne des points ou lorsqu'il en perd. La note explicative précise également que le score peut être négatif, comme indiqué dans l'exigence EF-07.4 et dans le critère d'acceptation de la manche à miser.
+
+- **Responsabilité du calcul :** Nous avons placé la méthode calculer_score_miser dans la classe Score, car c'est cette classe qui est directement liée au résultat obtenu. Cela permet de garder le calcul au bon endroit et d'éviter de répartir cette logique dans plusieurs classes.
