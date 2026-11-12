@@ -47,3 +47,22 @@
 * **Spécification PRE / POST :**
   * **PRE :** `self` est une instance valide de `Capitaine`.
   * **POST :** `self.__points_soirees` est une liste vide (`[]`), tandis que les attributs d'identité (`__id`, `__nom`, `__prenom`, `__telephone`) restent inchangés.
+
+
+## Ilian Benzakour
+### 1. `Score.calculer_score_miser`
+* **Signature :** `def calculer_score_miser(self, est_correcte: bool, valeur_mise: int) -> int`
+* **Code source :** [models/score.py](../blob/main/models/score.py#L22)
+* **Valeurs d'entrée / sortie :**
+
+| État initial (`self.__points_base`, `self.__mise`, `self.__bonne_reponse_mise`) | Paramètres (`est_correcte`, `valeur_mise`) | Valeur de sortie / Effet |
+| :--- | :--- | :--- |
+| `(10, 0, False)` | `est_correcte = True`, `valeur_mise = 3` | `3` (`self.__points_base == 3`, `self.__mise == 3`, `self.__bonne_reponse_mise == True`) |
+| `(10, 0, False)` | `est_correcte = False`, `valeur_mise = 4` | `-4` (`self.__points_base == -4`, `self.__mise == 4`, `self.__bonne_reponse_mise == False`) |
+| `(10, 0, False)` | `est_correcte = True`, `valeur_mise = 6` | Lève une exception `ValueError` ("La mise doit être comprise entre 1 et 5 points.") et l'état interne reste inchangé. |
+
+* **Spécification PRE / POST :**
+  * **PRE :** `est_correcte` est un booléen, `valeur_mise` est un entier, et `self` est une instance valide de `Score`.
+  * **POST :** 
+    * Si `1 <= valeur_mise <= 5`, met à jour `self.__mise` à `valeur_mise`, `self.__bonne_reponse_mise` à `est_correcte`, redéfinit `self.__points_base` à `0`, puis ajoute ou retranche `valeur_mise` selon la valeur de `est_correcte`, et retourne le nouveau total (`valeur_mise` ou `-valeur_mise`).
+    * Si `valeur_mise` est strictement inférieur à 1 ou supérieur à 5, lève une exception `ValueError` sans modifier l'état interne de l'objet.
