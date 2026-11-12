@@ -1,15 +1,46 @@
 _L’intelligence artificielle a été utilisée comme outil d’assistance pour contribuer à la reformulation de certaines phrases, dans le but d’améliorer la clarté et la cohérence du document._
 ```mermaid
 classDiagram
+    class Cafe {
+        -String nom
+        -Object etat_precedent
+        +rechercher_capitaine(String nom, String prenom) Capitaine
+        +creer_capitaine(String nom, String prenom, String tel) Capitaine
+        +creer_equipe(Capitaine cap, String nom_soiree, int nb_participants) Equipe
+        +rechercher_soirees(String critere, String valeur) List~SoireeQuiz~
+        +ajouter_question(Question q) void
+        +supprimer_question(String id) void
+        +importer_questions(String chemin_fichier) void
+        +a_soiree_en_cours() bool
+        +serialiser_etat() String
+        +restaurer_etat(String donnees) void
+        +sauvegarder_etat_temporaire() void
+        +a_un_etat_precedent() bool
+        +restaurer_etat_precedent() void
+    }
+
+    class Sauvegarde {
+        -Date date_sauvegarde
+        -String chemin_usb
+        +verifier_support_externe(String chemin_usb) bool
+        +exporter_donnees(Cafe cafe, String chemin_usb) void
+        +importer_donnees(String chemin_fichier) String
+    }
+
     class SoireeQuiz {
         -Date date
         -int nb_manches
         -int nb_questions_par_manche
         -bool en_cours
-        +creer_soiree(Date date) SoireeQuiz
+        +creer_soiree(Date date, int nb_manches, int nb_questions) SoireeQuiz$
         +inscrire_equipe(Equipe e) void
         +ajouter_manche(Manche m) void
+        +enregistrer_score_equipe(Equipe e, int manche_num, int pts) void
+        +modifier_score_equipe(Equipe e, int manche_num, int nouveaux_pts) void
         +calculer_classement_soiree() List~Equipe~
+        +departager_egalite(Equipe e1, Equipe e2, Equipe gagnante) void
+        +correspond_critere(String critere, String valeur) bool
+        +obtenir_classement_detaille() List~Score~
         +cloturer_soiree() void
     }
 
@@ -35,14 +66,18 @@ classDiagram
         -String nom
         -String prenom
         -String telephone
+        -List~int~ points_soirees
+        +associer_equipe(Equipe e) void
         +ajouter_points_championnat(int pts) void
         +calculer_points_top10() int
+        +reinitialiser_points_saison() void
     }
 
     class Equipe {
         -String id
         -String nom_soiree
         -int nb_participants
+        -bool vainqueur_subsidiaire
         +calculer_score_total() int
     }
 
@@ -51,16 +86,27 @@ classDiagram
         -int mise
         -bool bonne_reponse_mise
         +calculer_points_manche() int
+        +modifier_points(int nouveaux_points) void
+        +calculer_score_miser(bool est_correcte, int valeur_mise) int
+        +ajouter_points(int valeur_mise) void
+        +retrancher_points(int valeur_mise) void
     }
 
     class ChampionnatAnnuel {
         -int annee
         +calculer_classement_annuel() List~Capitaine~
+        +trier_capitaines_par_points() List~Capitaine~
+        +determiner_gagnant() Capitaine
         +reinitialiser_points() void
     }
 
+    Cafe "1" *-- "0..*" SoireeQuiz : organise
+    Cafe "1" o-- "0..*" Capitaine : enregistre
+    Cafe "1" o-- "0..*" Question : stocke
+    Cafe "1" *-- "0..*" ChampionnatAnnuel : gere
+    Cafe "1" ..> "0..*" Sauvegarde : utilise
     SoireeQuiz "1" *-- "1..*" Manche : compose
-    SoireeQuiz "0..*" -- "1..*" Equipe : participe
+    SoireeQuiz "1" -- "0..*" Equipe : participe
     Capitaine "1" -- "0..*" Equipe : represente
     Equipe "1" -- "0..*" Score : obtient
     Manche "1" -- "0..*" Score : contient
