@@ -80,3 +80,17 @@
 * **Spécification PRE / POST :**
   * **PRE :** `self` est une instance valide de `Score` et `self.__points_base` est un entier.
   * **POST :** Retourne la valeur actuelle de `self.__points_base` sans modifier l'état interne de l'objet.
+### 3. `Score.ajouter_points`
+* **Signature :** `def ajouter_points(self, valeur_mise: int) -> None`
+* **Code source :** [models/score.py](../blob/main/models/score.py#L25)
+* **Valeurs d'entrée / sortie :**
+
+| État initial (`self.__points_base`) | Paramètre (`valeur_mise`) | Valeur de sortie / Effet |
+| :--- | :--- | :--- |
+| `10` | `3` | `None` (`self.__points_base == 13`) |
+| `0` | `5` | `None` (`self.__points_base == 5`) |
+| `10` | `0` | `None` (`self.__points_base == 10`) |
+
+* **Spécification PRE / POST :**
+  * **PRE :** `self` est une instance valide de `Score`, `self.__points_base` est un entier, et `valeur_mise` est un entier positif ou nul.
+  * **POST :** Ajoute `valeur_mise` à `self.__points_base` (`self.__points_base` est incrémenté de la valeur de `valeur_mise`) et retourne `None`.
