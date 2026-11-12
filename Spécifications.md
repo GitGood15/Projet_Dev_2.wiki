@@ -19,7 +19,7 @@
 
 ### 2. `Capitaine.ajouter_points_championnat`
 * **Signature :** `def ajouter_points_championnat(self, pts: int) -> None`
-* **Code source :** [models/capitaine.py](../blob/main/models/capitaine.py#L41)
+* **Code source :** [models/capitaine.py](../blob/main/models/capitaine.py#L40)
 * **Valeurs d'entrée / sortie :**
 
 | État initial (`self.__points_soirees`) | Paramètre (`pts`) | Valeur de sortie / Effet |
