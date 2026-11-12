@@ -32,3 +32,18 @@
   * **PRE :** `pts` est un entier et `self.__points_soirees` est une liste d'entiers.
   * **POST :** Si `pts > 0`, `pts` est ajouté à la fin de `self.__points_soirees` ; sinon `self.__points_soirees` reste inchangée.
 
+---
+
+### 3. `Capitaine.reinitialiser_points_saison`
+* **Signature :** `def reinitialiser_points_saison(self) -> None`
+* **Code source :** [models/capitaine.py](../blob/main/models/capitaine.py#L49)
+* **Valeurs d'entrée / sortie :**
+
+| État initial (`self.__points_soirees`) | Valeur de sortie / Effet |
+| :--- | :--- |
+| `[20, 18, 14, 12]` | `None` (`self.__points_soirees == []`) |
+| `[]` | `None` (`self.__points_soirees == []`) |
+
+* **Spécification PRE / POST :**
+  * **PRE :** `self` est une instance valide de `Capitaine`.
+  * **POST :** `self.__points_soirees` est une liste vide (`[]`), tandis que les attributs d'identité (`__id`, `__nom`, `__prenom`, `__telephone`) restent inchangés.
