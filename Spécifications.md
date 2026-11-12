@@ -66,3 +66,17 @@
   * **POST :** 
     * Si `1 <= valeur_mise <= 5`, met à jour `self.__mise` à `valeur_mise`, `self.__bonne_reponse_mise` à `est_correcte`, redéfinit `self.__points_base` à `0`, puis ajoute ou retranche `valeur_mise` selon la valeur de `est_correcte`, et retourne le nouveau total (`valeur_mise` ou `-valeur_mise`).
     * Si `valeur_mise` est strictement inférieur à 1 ou supérieur à 5, lève une exception `ValueError` sans modifier l'état interne de l'objet.
+### 2. `Score.calculer_points_manche`
+* **Signature :** `def calculer_points_manche(self) -> int`
+* **Code source :** [models/score.py](../blob/main/models/score.py#L16)
+* **Valeurs d'entrée / sortie :**
+
+| État interne (`self.__points_base`) | Valeur de sortie |
+| :--- | :--- |
+| `0` (aucun point de base) | `0` |
+| `15` (points de base initiaux) | `15` |
+| `-5` (points de base après une mise perdue) | `-5` |
+
+* **Spécification PRE / POST :**
+  * **PRE :** `self` est une instance valide de `Score` et `self.__points_base` est un entier.
+  * **POST :** Retourne la valeur actuelle de `self.__points_base` sans modifier l'état interne de l'objet.
