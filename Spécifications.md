@@ -14,3 +14,21 @@
 * **Spécification PRE / POST :**
   * **PRE :** `self.__points_soirees` est une liste d'entiers positifs.
   * **POST :** Retourne la somme des `min(10, len(self.__points_soirees))` plus grandes valeurs de `self.__points_soirees` sans modifier l'ordre ni le contenu de `self.__points_soirees`.
+
+---
+
+### 2. `Capitaine.ajouter_points_championnat`
+* **Signature :** `def ajouter_points_championnat(self, pts: int) -> None`
+* **Code source :** [models/capitaine.py](../blob/main/models/capitaine.py#L41)
+* **Valeurs d'entrée / sortie :**
+
+| État initial (`self.__points_soirees`) | Paramètre (`pts`) | Valeur de sortie / Effet |
+| :--- | :--- | :--- |
+| `[20, 16]` | `18` | `None` (`self.__points_soirees == [20, 16, 18]`) |
+| `[20, 16]` | `0` | `None` (`self.__points_soirees` reste `[20, 16]`) |
+| `[20, 16]` | `-5` | `None` (`self.__points_soirees` reste `[20, 16]`) |
+
+* **Spécification PRE / POST :**
+  * **PRE :** `pts` est un entier et `self.__points_soirees` est une liste d'entiers.
+  * **POST :** Si `pts > 0`, `pts` est ajouté à la fin de `self.__points_soirees` ; sinon `self.__points_soirees` reste inchangée.
+
