@@ -52,7 +52,7 @@
 ## Ilian Benzakour
 ### 1. `Score.calculer_score_miser`
 * **Signature :** `def calculer_score_miser(self, est_correcte: bool, valeur_mise: int) -> int`
-* **Code source :** [models/score.py](../blob/main/models/score.py#L22)
+* **Code source :** [models/score.py](../blob/main/models/score.py#L25)
 * **Valeurs d'entrée / sortie :**
 
 | État initial (`self.__points_base`, `self.__mise`, `self.__bonne_reponse_mise`) | Paramètres (`est_correcte`, `valeur_mise`) | Valeur de sortie / Effet |
@@ -68,7 +68,7 @@
     * Si `valeur_mise` est strictement inférieur à 1 ou supérieur à 5, lève une exception `ValueError` sans modifier l'état interne de l'objet.
 ### 2. `Score.calculer_points_manche`
 * **Signature :** `def calculer_points_manche(self) -> int`
-* **Code source :** [models/score.py](../blob/main/models/score.py#L16)
+* **Code source :** [models/score.py](../blob/main/models/score.py#L19)
 * **Valeurs d'entrée / sortie :**
 
 | État interne (`self.__points_base`) | Valeur de sortie |
@@ -82,7 +82,7 @@
   * **POST :** Retourne la valeur actuelle de `self.__points_base` sans modifier l'état interne de l'objet.
 ### 3. `Score.ajouter_points`
 * **Signature :** `def ajouter_points(self, valeur_mise: int) -> None`
-* **Code source :** [models/score.py](../blob/main/models/score.py#L25)
+* **Code source :** [models/score.py](../blob/main/models/score.py#L40)
 * **Valeurs d'entrée / sortie :**
 
 | État initial (`self.__points_base`) | Paramètre (`valeur_mise`) | Valeur de sortie / Effet |
