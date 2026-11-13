@@ -48,6 +48,8 @@
   * **PRE :** `self` est une instance valide de `Capitaine`.
   * **POST :** `self.__points_soirees` est une liste vide (`[]`), tandis que les attributs d'identité (`__id`, `__nom`, `__prenom`, `__telephone`) restent inchangés.
 
+## Ismail Mehane
+
 
 ## Ilian Benzakour
 ### 1. `Score.calculer_score_miser`
