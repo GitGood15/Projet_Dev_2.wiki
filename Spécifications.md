@@ -52,7 +52,7 @@
 ### 1. `Equipe.ajouter_score`
 
 - **Signature :** `def ajouter_score(self, score: 'Score') -> None`
-- **Code source :** [models/equipe.py](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/equipe.py#LXX)
+- **Code source :** [models/equipe.py](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/equipe.py#L44)
 - **Valeurs d'entrée / sortie :**
 
 | État initial (`self.__scores`) |       Paramètre (`score`) | Valeur de sortie / Effet                          |
@@ -70,7 +70,7 @@
 ### 2. `Equipe.calculer_score_total`
 
 - **Signature :** `def calculer_score_total(self) -> int`
-- **Code source :** [models/equipe.py](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/equipe.py#LXX)
+- **Code source :** [models/equipe.py](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/equipe.py#L49)
 - **Valeurs d'entrée / sortie :**
 
 | État interne (`self.__scores`, points de base de chaque `Score`) | Valeur de sortie |
@@ -88,7 +88,7 @@
 ### 3. `Equipe.definir_vainqueur_subsidiaire`
 
 - **Signature :** `def definir_vainqueur_subsidiaire(self, est_vainqueur: bool) -> None`
-- **Code source :** [models/equipe.py](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/equipe.py#LXX)
+- **Code source :** [models/equipe.py](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/equipe.py#L53)
 - **Valeurs d'entrée / sortie :**
 
 | État initial (`self.__vainqueur_subsidiaire`) | Paramètre (`est_vainqueur`) | Valeur de sortie / Effet                         |
