@@ -147,3 +147,61 @@
 * **Spécification PRE / POST :**
   * **PRE :** `self` est une instance valide de `Score`, `self.__points_base` est un entier, et `valeur_mise` est un entier positif ou nul.
   * **POST :** Ajoute `valeur_mise` à `self.__points_base` (`self.__points_base` est incrémenté de la valeur de `valeur_mise`) et retourne `None`.
+
+## Gildas KOCKEROLS
+
+### 1. `enregistrer_score`
+
+- **Signature :** `def enregistrer_score(self, e: Equipe, pts: int, mise: int, correcte: bool) -> Score`
+- **Code source :** `models/question.py`
+- **Valeurs d'entrée / sortie :**
+
+| Paramètres d'entrée | État interne | Valeur de sortie / Effet |
+|---|---|---|
+| `e = None`, `pts = 10`, `mise = 0`, `correcte = True` | Peu importe | `ValueError("L'équipe ne peut pas être nulle.")` |
+| `e = equipe1`, `pts = 20`, `mise = 0`, `correcte = True` | `self.__est_a_miser = False` | Retourne `Score(20, 0, True)` et ajoute le score à `self.__scores` et à l'équipe |
+| `e = equipe1`, `pts = -5`, `mise = 0`, `correcte = False` | `self.__est_a_miser = False` | `ValueError("Dans une manche classique, le score ne peut pas être négatif.")` |
+| `e = equipe1`, `pts = 10`, `mise = 5`, `correcte = True` | `self.__est_a_miser = True` | Retourne un `Score` calculé avec la mise de `5`, ajouté à `self.__scores` et à l'équipe |
+| `e = equipe1`, `pts = 10`, `mise = 5`, `correcte = False` | `self.__est_a_miser = True` | Retourne un `Score` calculé avec une réponse incorrecte, ajouté à `self.__scores` et à l'équipe |
+
+- **Spécification PRE / POST :**
+  - **PRE :** `e` est une instance de `Equipe` non nulle, `pts` et `mise` sont des entiers et `correcte` est un booléen. Si `self.__est_a_miser == False`, alors `pts >= 0`.
+  - **POST :** Retourne un objet `Score`. Si `self.__est_a_miser == True`, le score est calculé avec `calculer_score_miser(correcte, mise)`. Sinon, le score est créé avec `Score(pts, 0, correcte)`. Le score est ajouté à `self.__scores` et à l'équipe `e`.
+
+
+### 2. `est_disponible`
+
+- **Signature :** `def est_disponible(self, date_soiree: date) -> bool`
+- **Code source :** `models/question.py`
+- **Valeurs d'entrée / sortie :**
+
+| État interne (`self.__derniere_utilisation`) | Paramètre (`date_soiree`) | Valeur de sortie |
+|---|---|---|
+| `None` | `date(2026, 11, 13)` | `True` (question jamais utilisée) |
+| `date(2024, 5, 10)` | `date(2025, 5, 9)` | `False` (moins d'un an écoulé) |
+| `date(2024, 5, 10)` | `date(2025, 5, 10)` | `True` (un an exactement) |
+| `date(2024, 5, 10)` | `date(2025, 6, 10)` | `True` (plus d'un an écoulé) |
+| `date(2024, 2, 29)` | `date(2025, 2, 28)` | `False` (cas particulier du 29 février) |
+| `date(2024, 2, 29)` | `date(2025, 3, 1)` | `True` (un an écoulé, report au 1er mars) |
+
+- **Spécification PRE / POST :**
+  - **PRE :** `date_soiree` est un objet de type `date` et `self.__derniere_utilisation` est soit `None`, soit un objet de type `date`.
+  - **POST :** Retourne `True` si `self.__derniere_utilisation == None` ou si `date_soiree` est supérieure ou égale à la date de dernière utilisation augmentée d'un an. Sinon, retourne `False`. Si la dernière utilisation était un 29 février et que l'année suivante n'est pas bissextile, la date de disponibilité est fixée au 1er mars. Ne modifie pas `self.__derniere_utilisation`.
+
+
+### 3. `marquer_utilisee`
+
+- **Signature :** `def marquer_utilisee(self, date_soiree: date) -> None`
+- **Code source :** `models/question.py`
+- **Valeurs d'entrée / sortie :**
+
+| État initial (`self.__derniere_utilisation`) | Paramètre (`date_soiree`) | Valeur de sortie / Effet |
+|---|---|---|
+| `None` | `date(2026, 11, 13)` | `None` (`self.__derniere_utilisation == date(2026, 11, 13)`) |
+| `date(2025, 5, 10)` | `date(2026, 5, 10)` | `None` (`self.__derniere_utilisation == date(2026, 5, 10)`) |
+| `date(2026, 1, 15)` | `date(2026, 6, 20)` | `None` (`self.__derniere_utilisation == date(2026, 6, 20)`) |
+
+- **Spécification PRE / POST :**
+  - **PRE :** `date_soiree` est un objet de type `date` et `self.__derniere_utilisation` est soit `None`, soit un objet de type `date`.
+  - **POST :** `self.__derniere_utilisation == date_soiree`. L'ancienne date de dernière utilisation est remplacée par `date_soiree`. La méthode retourne `None`.
+
