@@ -62,8 +62,8 @@
 | `[score_a]`| `score_a`| `None` (`self.__scores` reste `[score_a]`)        |
 
 - **Spécification PRE / POST :**
-  * **PRE :** `score` est une instance valide de `Score` et `self.__scores` est une liste.
-  * **POST :** Si `score` n'est pas déjà dans `self.__scores`, il est ajouté à la fin ; sinon `self.__scores` reste inchangée. Retourne `None`.
+  * **PRE :** `score` est une instance valide de `Score` et `self.__scores` est une liste
+  * **POST :** Si `score` n'est pas déjà dans `self.__scores` il est ajouté à la fin  sinon `self.__scores` reste inchangée Retourne `None`
 
 ---
 
@@ -80,8 +80,8 @@
 | `[Score(15), Score(-5)]` (une mise perdue)| `10` |
 
 - **Spécification PRE / POST :**
-  * **PRE :** `self` est une instance valide de `Equipe` et chaque élément de `self.__scores` possède une méthode `calculer_points_manche()` qui retourne un entier.
-  * **POST :** Retourne la somme de `calculer_points_manche()` de tous les scores de `self.__scores` (`0` si la liste est vide), sans modifier l'état interne de l'objet.
+  * **PRE :** `self` est une instance valide de `Equipe` et chaque élément de `self.__scores` possède une méthode `calculer_points_manche()` qui retourne un entier
+  * **POST :** Retourne la somme de `calculer_points_manche()` de tous les scores de `self.__scores` (`0` si la liste est vide), sans modifier l'état interne de l'objet
 
 ---
 
@@ -98,8 +98,8 @@
 | `False` | `False`| `None` (`self.__vainqueur_subsidiaire == False`) |
 
 - **Spécification PRE / POST :**
-  * **PRE :** `est_vainqueur` est un booléen et `self` est une instance valide de `Equipe`.
-  * **POST :** `self.__vainqueur_subsidiaire` vaut `est_vainqueur`. Les autres attributs (`__id`, `__nom_soiree`, `__nb_participants`, `__capitaine`, `__scores`) restent inchangés. Retourne `None`.
+  * **PRE :** `est_vainqueur` est un booléen et `self` est une instance valide de `Equipe`
+  * **POST :** `self.__vainqueur_subsidiaire` vaut `est_vainqueur` Les autres attributs (`__id`, `__nom_soiree`, `__nb_participants`, `__capitaine`, `__scores`) restent inchangés. Retourne `None`
 
 
 ## Ilian Benzakour
