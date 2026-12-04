@@ -246,3 +246,135 @@ def supprimer_question(self, id: str) -> None
 | `test_identifiant_inconnu_renvoie_une_erreur` | identifiant inconnu | `ValueError`, liste inchangée |
 | `test_soiree_en_cours_renvoie_une_erreur` | soirée en cours | `ValueError`, liste inchangée |
 | `test_suppression_annulable` | annulation après suppression | la question est rétablie |
+
+# Gildas
+
+### Méthode 1 : `Score.calculer_score_miser`
+
+**Signature et pointeur vers le code**
+
+```python
+def calculer_score_miser(self, est_correcte: bool, valeur_mise: int) -> int
+```
+
+[`models/score.py`, lignes 25 à 38](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/score.py#L25-L38)
+
+**Tableau entrées / sorties**
+
+| Entrée `est_correcte` | Entrée `valeur_mise` | Points avant | Sortie | Résultat |
+|---|---|---|---|---|
+| `True` | `4` | `0` | `4` | Mise gagnée |
+| `False` | `3` | `0` | `-3` | Mise perdue |
+| `True` | `2` | `10` | `2` | Les anciens points sont ignorés |
+| `True` | `1` | `0` | `1` | Mise minimale acceptée |
+| `True` | `5` | `0` | `5` | Mise maximale acceptée |
+| `True` | `0` ou `6` | `10` | — | `ValueError`, score inchangé |
+
+**Spécification PRE / POST**
+
+- **PRE** : `est_correcte` est un booléen et `valeur_mise` est un entier.
+- **POST** :
+  - si la mise est inférieure à 1 ou supérieure à 5, une `ValueError` est levée et le score n'est pas modifié ;
+  - si la mise est valide, l'attribut `mise` prend la valeur de `valeur_mise` ;
+  - l'attribut `bonne_reponse_mise` prend la valeur de `est_correcte` ;
+  - si la réponse est correcte, `points_base` prend la valeur de la mise ;
+  - sinon, `points_base` prend la valeur négative de la mise ;
+  - les anciens points ne sont pas pris en compte ;
+  - la méthode renvoie `points_base`.
+
+**Pointeur vers le fichier de test**
+
+[`tests/test_Gildas.py`, lignes 8 à 36](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Gildas.py#L8-L36), classe `TestCalculerScoreMiser`
+
+| Test | Cas couvert | Résultat attendu |
+|---|---|---|
+| `test_mise_correcte_ajoute_la_mise` | Bonne réponse avec une mise de 4 | Renvoie `4`, `mise` vaut `4` et `bonne_reponse_mise` vaut `True` |
+| `test_mise_incorrecte_retranche_la_mise` | Mauvaise réponse avec une mise de 3 | Renvoie `-3` et `bonne_reponse_mise` vaut `False` |
+| `test_points_precedents_sont_ignores` | 10 points précédents et une mise de 2 | Renvoie `2` |
+| `test_bornes_1_et_5_sont_acceptees` | Mises de 1 et 5 | Les deux mises sont acceptées |
+| `test_mise_hors_bornes_renvoie_une_erreur_sans_modifier_le_score` | Mises de 0 et 6 | `ValueError`, `points_base` reste à `10` et `mise` reste à `0` |
+
+---
+
+### Méthode 2 : `Sauvegarde.importer_donnees`
+
+**Signature et pointeur vers le code**
+
+```python
+def importer_donnees(self, chemin_fichier: str) -> str
+```
+
+[`services/sauvegarde.py`, lignes 42 à 48](https://github.com/GitGood15/Projet_Dev_2/blob/main/services/sauvegarde.py#L42-L48)
+
+**Tableau entrées / sorties**
+
+| Entrée `chemin_fichier` | Sortie | Résultat |
+|---|---|---|
+| Fichier contenant `{"nom": "Test"}` | `'{"nom": "Test"}'` | Contenu du fichier récupéré |
+| `"/chemin/qui/nexiste/pas.json"` | `FileNotFoundError` | Fichier inexistant |
+| `""` | `FileNotFoundError` | Chemin vide |
+| Chemin vers un dossier | `FileNotFoundError` | Le chemin ne correspond pas à un fichier |
+| Fichier contenant le caractère `é` | Texte contenant `é` | Lecture correcte en UTF-8 |
+
+**Spécification PRE / POST**
+
+- **PRE** : `chemin_fichier` est une chaîne de caractères.
+- **POST** :
+  - si le chemin est vide ou ne correspond pas à un fichier existant, une `FileNotFoundError` est levée ;
+  - si le fichier existe, son contenu est lu avec l'encodage UTF-8 ;
+  - la méthode renvoie le contenu du fichier sous forme de chaîne de caractères ;
+  - le fichier d'origine n'est pas modifié.
+
+**Pointeur vers le fichier de test**
+
+[`tests/test_Gildas.py`, lignes 38 à 64](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Gildas.py#L38-L64), classe `TestImporterDonnees`
+
+| Test | Cas couvert | Résultat attendu |
+|---|---|---|
+| `test_fichier_existant_renvoie_son_contenu` | Lecture d'un fichier existant | Renvoie le contenu exact du fichier |
+| `test_fichier_inexistant_renvoie_une_erreur` | Fichier inexistant | `FileNotFoundError` |
+| `test_chemin_vide_renvoie_une_erreur` | Chemin vide | `FileNotFoundError` |
+| `test_dossier_au_lieu_de_fichier_renvoie_une_erreur` | Dossier donné à la place d'un fichier | `FileNotFoundError` |
+| `test_contenu_utf8_est_lu_correctement` | Fichier contenant un caractère accentué | Le caractère `é` est présent dans le résultat |
+
+---
+
+### Méthode 3 : `Sauvegarde.verifier_support_externe`
+
+**Signature et pointeur vers le code**
+
+```python
+def verifier_support_externe(self, chemin_usb: str) -> bool
+```
+
+[`services/sauvegarde.py`, lignes 19 à 23](https://github.com/GitGood15/Projet_Dev_2/blob/main/services/sauvegarde.py#L19-L23)
+
+**Tableau entrées / sorties**
+
+| Entrée `chemin_usb` | Sortie | Résultat |
+|---|---|---|
+| `""` | `False` | Chemin vide |
+| `"   "` | `False` | Chemin composé uniquement d'espaces |
+| `"/chemin/qui/nexiste/pas"` | `False` | Dossier inexistant |
+| Chemin vers un fichier | `False` | Le chemin ne correspond pas à un dossier |
+| Dossier accessible en écriture | `True` | Support utilisable pour la sauvegarde |
+
+**Spécification PRE / POST**
+
+- **PRE** : `chemin_usb` est une chaîne de caractères.
+- **POST** :
+  - si le chemin est vide, ne correspond pas à un dossier existant ou si le dossier n'est pas accessible en écriture, la méthode renvoie `False` ;
+  - si le chemin correspond à un dossier existant et accessible en écriture, la méthode renvoie `True` ;
+  - aucun attribut n'est modifié et aucun fichier n'est créé.
+
+**Pointeur vers le fichier de test**
+
+[`tests/test_Gildas.py`, lignes 66 à 84](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Gildas.py#L66-L84), classe `TestVerifierSupportExterne`
+
+| Test | Cas couvert | Résultat attendu |
+|---|---|---|
+| `test_chemin_vide_renvoie_false` | Chaîne de caractères vide | `False` |
+| `test_chemin_compose_d_espaces_renvoie_false` | Chemin contenant uniquement des espaces | `False` |
+| `test_chemin_inexistant_renvoie_false` | Dossier inexistant | `False` |
+| `test_fichier_au_lieu_d_un_dossier_renvoie_false` | Fichier donné à la place d'un dossier | `False` |
+| `test_dossier_accessible_en_ecriture_renvoie_true` | Dossier temporaire accessible en écriture | `True` |
