@@ -121,7 +121,59 @@ def calculer_classement_annuel(self) -> list
 | `test_egalite_conserve_l_ordre_d_origine` | deux capitaines à 15 points | `[C, B]` |
 | `test_seuls_les_10_meilleurs_resultats_comptent` | 12 résultats contre 1 | `[B, A]` |
 | `test_liste_des_capitaines_non_modifiee` | appel répété | ordre interne inchangé |
+
 # Ismail Mehane
+### Méthode : `Manche.enregistrer_score`
+
+**Signature et pointeur vers le code**
+
+```python
+def enregistrer_score(self, e: Equipe, pts: int, mise: int, correcte: bool) -> Score
+```
+
+[`models/manche.py`, lignes 59 à 77](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/manche.py#L59-L77)
+
+**Tableau entrées / sorties**
+
+| Manche à miser | Entrée `e` | Entrée `pts` | Entrée `mise` | Entrée `correcte` | Sortie : `points_base` | Résultat |
+|---|---|---|---|---|---|---|
+| Non | équipe sans score | `6` | `0` | `True` | `6` | Score ajouté à la manche et à l'équipe |
+| Oui | équipe sans score | `0` | `3` | `False` | `-3` | Score ajouté, mise de `3` enregistrée |
+| Oui | équipe sans score | `0` | `5` | `True` | `5` | Score ajouté |
+| Non | équipe sans score | `-1` | `0` | `True` | — | `ValueError` : points négatifs |
+| Non | équipe déjà scorée | `4` | `0` | `True` | — | `ValueError` : score déjà encodé |
+| Non | `None` | `3` | `0` | `True` | — | `ValueError` |
+| Oui | équipe sans score | `0` | `9` | `True` | — | `ValueError` : mise hors bornes |
+
+**Spécification PRE / POST**
+
+- **PRE** :
+  - `e` n'est pas `None` ;
+  - en manche classique, `pts` est positif ou nul ;
+  - en manche à miser, `mise` est compris entre 1 et 5 ;
+  - `e` n'a pas encore de score dans cette manche.
+- **POST** :
+  - si une condition PRE n'est pas respectée, une `ValueError` est levée et aucun score n'est ajouté ;
+  - sinon, un objet `Score` est ajouté aux scores de la manche et à ceux de l'équipe ;
+  - en manche à miser, `points_base` vaut `mise` si `correcte` est vrai, et `-mise` sinon ;
+  - la méthode renvoie ce `Score`.
+
+**Pointeur vers le fichier de test**
+
+[`tests/test_enregistrer_score.py`, lignes 12 à 60](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_enregistrer_score.py#L12-L60), classe `TestEnregistrerScore`
+
+| Test | Cas couvert | Résultat attendu |
+|---|---|---|
+| `test_manche_classique_enregistre_les_points` | manche classique, 6 points | score de 6, total de l'équipe à 6 |
+| `test_manche_a_miser_perdue_retranche_la_mise` | mise de 3 perdue | `points_base` à `-3` |
+| `test_manche_a_miser_gagnee_ajoute_la_mise` | mise de 5 gagnée | `points_base` à `5` |
+| `test_points_negatifs_en_manche_classique_renvoient_une_erreur` | `-1` point | `ValueError`, aucun score |
+| `test_equipe_deja_scoree_renvoie_une_erreur` | second encodage | `ValueError`, total inchangé |
+| `test_equipe_none_renvoie_une_erreur` | équipe `None` | `ValueError` |
+| `test_mise_hors_bornes_renvoie_une_erreur` | mise de 9 | `ValueError`, aucun score |
+
+
+
 
 # Ilian Benzakour
 ### Méthode 1 : `Cafe.rechercher_capitaine`
