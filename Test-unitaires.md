@@ -121,3 +121,48 @@ def calculer_classement_annuel(self) -> list
 | `test_egalite_conserve_l_ordre_d_origine` | deux capitaines à 15 points | `[C, B]` |
 | `test_seuls_les_10_meilleurs_resultats_comptent` | 12 résultats contre 1 | `[B, A]` |
 | `test_liste_des_capitaines_non_modifiee` | appel répété | ordre interne inchangé |
+
+# Ilian Benzakour
+### Méthode 1 : `Cafe.rechercher_capitaine`
+
+**Signature et pointeur vers le code**
+
+```python
+def rechercher_capitaine(self, nom: str, prenom: str) -> Capitaine
+```
+
+[`models/cafe.py`, lignes 44 à 51](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/cafe.py#L44-L51)
+
+**Tableau entrées / sorties**
+
+Le café contient un capitaine `Dupont Jean`.
+
+| Entrée `nom` | Entrée `prenom` | Sortie |
+|---|---|---|
+| `"Dupont"` | `"Jean"` | le capitaine `Dupont Jean` |
+| `"  DUPONT "` | `" jean"` | le même capitaine `Dupont Jean` |
+| `"Martin"` | `"Paul"` | `None` |
+| `"Dupont"` | `"Paul"` | `None` |
+
+**Spécification PRE / POST**
+
+- **PRE** : `nom` et `prenom` sont des chaînes de caractères.
+- **POST** :
+  - la méthode compare `nom` et `prenom` aux capitaines du café, après suppression des espaces aux extrémités et passage en minuscules ;
+  - elle renvoie le premier capitaine dont le nom **et** le prénom correspondent ;
+  - si aucun capitaine ne correspond, elle renvoie `None` ;
+  - le café n'est pas modifié.
+
+**Pointeur vers le fichier de test**
+
+[`tests/test_Ilian.py`, lignes 44 à 62](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ilian.py#L44-L62), classe `TestCafeCapitaines`
+
+| Test | Cas couvert | Résultat attendu |
+|---|---|---|
+| `test_creer_capitaine_puis_rechercher` | recherche exacte | renvoie le capitaine créé |
+| `test_recherche_insensible_a_la_casse_et_aux_espaces` | casse et espaces différentes | renvoie le même capitaine |
+| `test_rechercher_capitaine_absent_renvoie_none` | capitaine absent du café | `None` |
+| `test_rechercher_capitaine_nom_identique_prenom_different_renvoie_none` | nom identique, prénom différent | `None` |
+
+***
+
