@@ -131,7 +131,7 @@ def calculer_classement_annuel(self) -> list
 def enregistrer_score(self, e: Equipe, pts: int, mise: int, correcte: bool) -> Score
 ```
 
-[`models/manche.py`, lignes 59 à 77](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/manche.py#L59-L77)
+[`tests/test_Ismail.py`, lignes 48 à 92](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ismail.py#L48-L92), classe `TestEnregistrerScore`
 
 **Tableau entrées / sorties**
 
@@ -160,7 +160,7 @@ def enregistrer_score(self, e: Equipe, pts: int, mise: int, correcte: bool) -> S
 
 **Pointeur vers le fichier de test**
 
-[`tests/test_enregistrer_score.py`, lignes 12 à 60](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_enregistrer_score.py#L12-L60), classe `TestEnregistrerScore`
+[`tests/test_Ismail.py`, lignes 94 à 114](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ismail.py#L94-L114), classe `TestEstDisponible`
 
 | Test | Cas couvert | Résultat attendu |
 |---|---|---|
@@ -171,6 +171,91 @@ def enregistrer_score(self, e: Equipe, pts: int, mise: int, correcte: bool) -> S
 | `test_equipe_deja_scoree_renvoie_une_erreur` | second encodage | `ValueError`, total inchangé |
 | `test_equipe_none_renvoie_une_erreur` | équipe `None` | `ValueError` |
 | `test_mise_hors_bornes_renvoie_une_erreur` | mise de 9 | `ValueError`, aucun score |
+
+### Méthode : `Question.est_disponible`
+
+**Signature et pointeur vers le code**
+
+```python
+def est_disponible(self, date_soiree: date) -> bool
+```
+
+[`tests/test_Ismail.py`, lignes 13 à 46](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ismail.py#L13-L46), classe `TestPoserQuestion`
+
+**Tableau entrées / sorties**
+
+| Entrée : `derniere_utilisation` | Entrée `date_soiree` | Sortie | Remarque |
+|---|---|---|---|
+| jamais posée (`None`) | `2026-01-01` | `True` | Toujours disponible |
+| `2025-03-10` | `2026-03-09` | `False` | Un jour trop tôt |
+| `2025-03-10` | `2026-03-10` | `True` | Exactement un an après |
+| `2024-02-29` | `2025-02-28` | `False` | Année suivante non bissextile, pas encore un an |
+| `2024-02-29` | `2025-03-01` | `True` | Le 1er mars, date de référence pour le 29 février |
+| `2020-01-01` | `2026-01-01` | `True` | Posée il y a longtemps |
+
+**Spécification PRE / POST**
+
+- **PRE** : `date_soiree` est une date ; `derniere_utilisation` est `None` ou une date.
+- **POST** :
+  - si la question n'a jamais été posée, la méthode renvoie `True` ;
+  - sinon, elle renvoie `True` si `date_soiree` est au moins égale à la date de la dernière utilisation augmentée d'un an ;
+  - si la dernière utilisation tombe le 29 février, la date de disponibilité est le 1er mars de l'année suivante ;
+  - la méthode ne modifie pas la question.
+
+**Pointeur vers le fichier de test**
+
+[`tests/test_est_disponible.py`, lignes 7 à 31](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_est_disponible.py#L7-L31), classe `TestEstDisponible`
+
+| Test | Cas couvert | Résultat attendu |
+|---|---|---|
+| `test_question_jamais_posee_est_disponible` | question jamais posée | `True` |
+| `test_question_posee_depuis_moins_d_un_an_n_est_pas_disponible` | un jour avant la date de disponibilité | `False` |
+| `test_question_disponible_exactement_un_an_apres` | date exacte d'un an plus tard | `True` |
+| `test_question_posee_le_29_fevrier_disponible_le_1er_mars` | cas du 29 février | `False` puis `True` |
+| `test_question_posee_il_y_a_longtemps_est_disponible` | posée depuis plusieurs années | `True` |
+
+
+### Méthode : `Manche.poser_question`
+
+**Signature et pointeur vers le code**
+
+```python
+def poser_question(self, question, date_soiree) -> None
+```
+
+[`models/manche.py`, lignes 43 à 52](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/manche.py#L43-L52)
+
+**Tableau entrées / sorties**
+
+| Entrée `question` | Entrée `date_soiree` | Sortie : `questions` | Sortie : `derniere_utilisation` | Résultat |
+|---|---|---|---|---|
+| Question jamais posée | `2026-03-14` | `[question]` | `2026-03-14` | Question ajoutée et datée |
+| `None` | `2026-03-14` | `[]` | — | `ValueError` |
+| Question déjà posée dans la manche | `2026-03-14` | inchangée | inchangée | `ValueError` |
+| Question posée le `2025-06-01` | `2026-01-01` | `[]` | inchangée | `ValueError` : moins d'un an |
+| Question posée le `2025-03-10` | `2026-03-10` | `[question]` | `2026-03-10` | Question ajoutée : un an écoulé |
+
+**Spécification PRE / POST**
+
+- **PRE** : `question` est une instance de `Question` ou `None`, et `date_soiree` est une date.
+- **POST** :
+  - si `question` vaut `None`, ou si elle figure déjà dans `questions`, une `ValueError` est levée ;
+  - si `question` n'est pas disponible à `date_soiree` (moins d'un an depuis sa dernière utilisation), une `ValueError` est levée ;
+  - sinon, `derniere_utilisation` de la question vaut `date_soiree`, et la question est ajoutée à `questions` ;
+  - la méthode ne renvoie rien (`None`).
+
+**Pointeur vers le fichier de test**
+
+[`tests/test_poser_question.py`, lignes 8 à 45](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_poser_question.py#L8-L45), classe `TestPoserQuestion`
+
+| Test | Cas couvert | Résultat attendu |
+|---|---|---|
+| `test_question_valide_est_ajoutee_et_datee` | question neuve | ajoutée, datée au `2026-03-14` |
+| `test_question_none_renvoie_une_erreur` | question `None` | `ValueError`, liste vide |
+| `test_meme_question_deux_fois_renvoie_une_erreur` | même question deux fois | `ValueError`, une seule question |
+| `test_question_posee_depuis_moins_d_un_an_renvoie_une_erreur` | question posée depuis moins d'un an | `ValueError`, liste vide |
+| `test_question_disponible_apres_un_an_est_ajoutee` | question posée il y a exactement un an | ajoutée |
+
 
 
 
