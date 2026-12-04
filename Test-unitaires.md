@@ -123,7 +123,7 @@ def calculer_classement_annuel(self) -> list
 | `test_liste_des_capitaines_non_modifiee` | appel répété | ordre interne inchangé |
 
 # Ismail Mehane
-### Méthode : `Manche.enregistrer_score`
+### Méthode 1 : `Manche.enregistrer_score`
 
 **Signature et pointeur vers le code**
 
@@ -131,7 +131,7 @@ def calculer_classement_annuel(self) -> list
 def enregistrer_score(self, e: Equipe, pts: int, mise: int, correcte: bool) -> Score
 ```
 
-[`tests/test_Ismail.py`, lignes 48 à 92](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ismail.py#L48-L92), classe `TestEnregistrerScore`
+[`models/manche.py`, lignes 59 à 77](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/manche.py#L59-L77)
 
 **Tableau entrées / sorties**
 
@@ -160,7 +160,7 @@ def enregistrer_score(self, e: Equipe, pts: int, mise: int, correcte: bool) -> S
 
 **Pointeur vers le fichier de test**
 
-[`tests/test_Ismail.py`, lignes 94 à 114](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ismail.py#L94-L114), classe `TestEstDisponible`
+[`tests/test_Ismail.py`, lignes 48 à 92](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ismail.py#L48-L92), classe `TestEnregistrerScore`
 
 | Test | Cas couvert | Résultat attendu |
 |---|---|---|
@@ -172,7 +172,9 @@ def enregistrer_score(self, e: Equipe, pts: int, mise: int, correcte: bool) -> S
 | `test_equipe_none_renvoie_une_erreur` | équipe `None` | `ValueError` |
 | `test_mise_hors_bornes_renvoie_une_erreur` | mise de 9 | `ValueError`, aucun score |
 
-### Méthode : `Question.est_disponible`
+***
+
+### Méthode 2 : `Question.est_disponible`
 
 **Signature et pointeur vers le code**
 
@@ -180,7 +182,7 @@ def enregistrer_score(self, e: Equipe, pts: int, mise: int, correcte: bool) -> S
 def est_disponible(self, date_soiree: date) -> bool
 ```
 
-[`tests/test_Ismail.py`, lignes 13 à 46](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ismail.py#L13-L46), classe `TestPoserQuestion`
+[`models/question.py`, lignes 44 à 57](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/question.py#L44-L57)
 
 **Tableau entrées / sorties**
 
@@ -204,7 +206,7 @@ def est_disponible(self, date_soiree: date) -> bool
 
 **Pointeur vers le fichier de test**
 
-[`tests/test_est_disponible.py`, lignes 7 à 31](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_est_disponible.py#L7-L31), classe `TestEstDisponible`
+[`tests/test_Ismail.py`, lignes 94 à 114](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ismail.py#L94-L114), classe `TestEstDisponible`
 
 | Test | Cas couvert | Résultat attendu |
 |---|---|---|
@@ -214,8 +216,9 @@ def est_disponible(self, date_soiree: date) -> bool
 | `test_question_posee_le_29_fevrier_disponible_le_1er_mars` | cas du 29 février | `False` puis `True` |
 | `test_question_posee_il_y_a_longtemps_est_disponible` | posée depuis plusieurs années | `True` |
 
+***
 
-### Méthode : `Manche.poser_question`
+### Méthode 3 : `Manche.poser_question`
 
 **Signature et pointeur vers le code**
 
@@ -246,7 +249,7 @@ def poser_question(self, question, date_soiree) -> None
 
 **Pointeur vers le fichier de test**
 
-[`tests/test_poser_question.py`, lignes 8 à 45](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_poser_question.py#L8-L45), classe `TestPoserQuestion`
+[`tests/test_Ismail.py`, lignes 13 à 46](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ismail.py#L13-L46), classe `TestPoserQuestion`
 
 | Test | Cas couvert | Résultat attendu |
 |---|---|---|
@@ -255,7 +258,6 @@ def poser_question(self, question, date_soiree) -> None
 | `test_meme_question_deux_fois_renvoie_une_erreur` | même question deux fois | `ValueError`, une seule question |
 | `test_question_posee_depuis_moins_d_un_an_renvoie_une_erreur` | question posée depuis moins d'un an | `ValueError`, liste vide |
 | `test_question_disponible_apres_un_an_est_ajoutee` | question posée il y a exactement un an | ajoutée |
-
 
 
 
