@@ -166,3 +166,83 @@ Le café contient un capitaine `Dupont Jean`.
 
 ***
 
+### Méthode 2 : `Cafe.ajouter_question`
+
+**Signature et pointeur vers le code**
+
+```python
+def ajouter_question(self, q: Question) -> None
+```
+
+[`models/cafe.py`, lignes 95 à 103](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/cafe.py#L95-L103)
+
+**Tableau entrées / sorties**
+
+| Entrée `q` | Soirée en cours | Sortie : `questions` | Sortie : `a_un_etat_precedent()` | Résultat |
+|---|---|---|---|---|
+| Question valide | Non | contient `q` | `True` | Question ajoutée |
+| `None` | Non | inchangée | inchangé | `ValueError` |
+| Question valide | Oui | inchangée | inchangé | `ValueError` |
+| Question valide | Non, soirée clôturée | contient `q` | `True` | Question ajoutée |
+
+**Spécification PRE / POST**
+
+- **PRE** : `q` est une instance de `Question` ou `None`.
+- **POST** :
+  - si une soirée est en cours, ou si `q` vaut `None`, une `ValueError` est levée et la banque de questions n'est pas modifiée ;
+  - sinon, l'état du café est sauvegardé, puis `q` est ajoutée à la fin de la banque de questions ;
+  - la méthode ne renvoie rien (`None`).
+
+**Pointeur vers le fichier de test**
+
+[`tests/test_Ilian.py`, lignes 9 à 42](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ilian.py#L9-L42), classe `TestAjouterQuestion`
+
+| Test | Cas couvert | Résultat attendu |
+|---|---|---|
+| `test_question_valide_sans_soiree_est_ajoutee` | question valide, aucune soirée | la question est dans `questions` |
+| `test_etat_precedent_sauvegarde_avant_ajout` | sauvegarde de l'état | `a_un_etat_precedent()` passe de `False` à `True` |
+| `test_question_none_renvoie_une_erreur` | question `None` | `ValueError`, liste vide |
+| `test_soiree_en_cours_renvoie_une_erreur` | soirée en cours | `ValueError`, liste vide |
+| `test_soiree_cloturee_permet_l_ajout` | soirée clôturée | la question est ajoutée |
+
+***
+
+### Méthode 3 : `Cafe.supprimer_question`
+
+**Signature et pointeur vers le code**
+
+```python
+def supprimer_question(self, id: str) -> None
+```
+
+[`models/cafe.py`, lignes 105 à 116](https://github.com/GitGood15/Projet_Dev_2/blob/main/models/cafe.py#L105-L116)
+
+**Tableau entrées / sorties**
+
+| Entrée `id` | Soirée en cours | Question d'identifiant `id` présente | Sortie : `questions` | Résultat |
+|---|---|---|---|---|
+| identifiant d'une question | Non | Oui | sans cette question | Question supprimée |
+| identifiant d'une question | Non | Oui, parmi plusieurs | sans cette question, les autres sont conservées | Seule la question indiquée est supprimée |
+| `"inexistant"` | Non | Non | inchangée | `ValueError` |
+| identifiant d'une question | Oui | Oui | inchangée | `ValueError` |
+
+**Spécification PRE / POST**
+
+- **PRE** : `id` est une chaîne de caractères.
+- **POST** :
+  - si une soirée est en cours, une `ValueError` est levée et la banque de questions n'est pas modifiée ;
+  - si aucune question n'a l'identifiant `id`, une `ValueError` est levée et la banque n'est pas modifiée ;
+  - sinon, l'état du café est sauvegardé, puis la question d'identifiant `id` est retirée de la banque, et les autres questions sont conservées ;
+  - la méthode ne renvoie rien (`None`).
+
+**Pointeur vers le fichier de test**
+
+[`tests/test_Ilian.py`, lignes 65 à 105](https://github.com/GitGood15/Projet_Dev_2/blob/main/tests/test_Ilian.py#L65-L105), classe `TestSupprimerQuestion`
+
+| Test | Cas couvert | Résultat attendu |
+|---|---|---|
+| `test_question_existante_est_supprimee` | suppression d'une question existante | liste vide |
+| `test_seule_la_question_indiquee_est_supprimee` | deux questions, suppression de la seconde | la première reste |
+| `test_identifiant_inconnu_renvoie_une_erreur` | identifiant inconnu | `ValueError`, liste inchangée |
+| `test_soiree_en_cours_renvoie_une_erreur` | soirée en cours | `ValueError`, liste inchangée |
+| `test_suppression_annulable` | annulation après suppression | la question est rétablie |
