@@ -121,6 +121,7 @@ def calculer_classement_annuel(self) -> list
 | `test_egalite_conserve_l_ordre_d_origine` | deux capitaines à 15 points | `[C, B]` |
 | `test_seuls_les_10_meilleurs_resultats_comptent` | 12 résultats contre 1 | `[B, A]` |
 | `test_liste_des_capitaines_non_modifiee` | appel répété | ordre interne inchangé |
+# Ismail Mehane
 
 # Ilian Benzakour
 ### Méthode 1 : `Cafe.rechercher_capitaine`
