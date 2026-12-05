@@ -1,5 +1,3 @@
-# Planning
-
 Après le MVP, le projet évoluera selon les étapes suivantes :
 
 # [DONE] Sprint 1 : Parcours principal et démonstration Kivy
