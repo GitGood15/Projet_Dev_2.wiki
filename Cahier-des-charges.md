@@ -505,7 +505,7 @@ Aucune maintenance prévue étant donné la nature du projet.
 | Q-05 | Faut-il permettre de restaurer une sauvegarde depuis une clé USB, ou uniquement de sauvegarder les données sur celle-ci ?                                          | M. Mertens | D-06, F-08, ENF-04, ENF-08     | Ouverte |
 | Q-06 | Lorsqu’une équipe rejoint le quiz en cours de soirée, comment son score et son classement final sont-ils calculés si elle n’a pas participé à toutes les manches ? | M. Mertens | RM-11, D-03, D-04, F-03, F-04  | Ouverte |
 
-#9b. Réponse question
+# 9b. Réponse question
 
 | *ID question* | *Réponse* |
 | --- | --- |
