@@ -494,17 +494,27 @@ Les principaux éléments vérifiés seront la gestion des équipes et des quest
 
 Aucune maintenance prévue étant donné la nature du projet.
 
-# 9. Questions ouvertes
+# 9a. Questions ouvertes
 
 | *ID* | *Question* | *À poser à* | *Éléments impactés* | *Statut* |
 | --- | --- | --- | --- | --- |
-| Q-01 | Le championnat annuel est-il calculé sur les 10 meilleurs résultats de chaque équipe ou sur l’ensemble des résultats de l’année ?                                  | M. Mertens | RM-12, D-05, F-06              | Ouverte |
-| Q-02 | Quel est le barème exact des points attribués selon le classement d’une soirée, en fonction du nombre d’équipes participantes ?                                    | M. Mertens | RM-13, D-05, F-06              | Ouverte |
-| Q-03 | Comment conserver l’historique et les points lorsqu’une équipe change de nom ou de capitaine ?                                                                     | M. Mertens | RM-03, RM-04, D-01, F-01, F-06 | Ouverte |
+| Q-01 | Le championnat annuel est-il calculé sur les 10 meilleurs résultats de chaque équipe ou sur l’ensemble des résultats de l’année ?                                  | M. Mertens | RM-12, D-05, F-06              | Fermé |
+| Q-02 | Quel est le barème exact des points attribués selon le classement d’une soirée, en fonction du nombre d’équipes participantes ?                                    | M. Mertens | RM-13, D-05, F-06              | Fermé |
+| Q-03 | Comment conserver l’historique et les points lorsqu’une équipe change de nom ou de capitaine ?                                                                     | M. Mertens | RM-03, RM-04, D-01, F-01, F-06 | Fermé |
 | Q-04 | Quels formats de fichiers doivent être pris en charge pour les questions : PowerPoint, Excel ou les deux ?                                                         | M. Mertens | D-02, F-02, F-03               | Ouverte |
 | Q-05 | Faut-il permettre de restaurer une sauvegarde depuis une clé USB, ou uniquement de sauvegarder les données sur celle-ci ?                                          | M. Mertens | D-06, F-08, ENF-04, ENF-08     | Ouverte |
 | Q-06 | Lorsqu’une équipe rejoint le quiz en cours de soirée, comment son score et son classement final sont-ils calculés si elle n’a pas participé à toutes les manches ? | M. Mertens | RM-11, D-03, D-04, F-03, F-04  | Ouverte |
 
+#9b. Réponse question
+
+| *ID question* | *Réponse* |
+| --- | --- |
+| Q-01 | Le classement du championnat annuel est établi sur base de la somme des 10 meilleurs résultats de chaque capitaine.|
+| Q-02 | Les équipes se voient attribué un certain nombre de points en fonction de leur rang pendant la soirée: 1er -> 20 points, 2ème -> 18 points, 3ème -> 16 points, etc... Au-delà de la 7ème position, chaque équipe reçoit 5 points. |
+| Q-03 | Chaque équipe est unique et M.Mertens reconnaît les groupes sans avoir besoin de la présence du capitaine. Si ce dernier est absent, les points iront quand même à l'équipe en question. |
+| Q-04 | / |
+| Q-05 | La restauration de sauvegarde à partir d'une clé USB est en cours de production. Le programme sait actuellement lire le contenu d'un fichier mais ne le réinjecte pas dans le code |
+| Q-06 | Si une équipe arrive en retard, elle commencera naturellement avec 0 points et devrai se débrouiller pour essayer de remonter. |
 # 10. Glossaire
 
 | *Terme* | *Définition* |
