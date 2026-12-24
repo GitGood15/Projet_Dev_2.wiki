@@ -59,7 +59,8 @@ sequenceDiagram
 
 # Diagramme 3 :  F-03 — Organiser une soirée         (Auteur: Ilian Benzakour)
 
-<img width="521" height="594" alt="Capture d’écran, le 2026-11-02 à 21 46 34" src="https://github.com/user-attachments/assets/cce8be8b-3542-447b-9340-85639f6147bc" />
+
+<img width="791" height="613" alt="Capture d’écran, le 2026-12-24 à 18 05 57" src="https://github.com/user-attachments/assets/0c70c798-0a53-440c-95c0-ab2d624e069b" />
 
 
 - Ce diagramme représente la création d'une partie par M.Mertens. Il peut ajuster le nombre de manches, de questions et de manches spéciales. Le programme vérifie si une équipe existe déjà en base de données ou s'il faut en créer une. Le programme fini par créer le partie
